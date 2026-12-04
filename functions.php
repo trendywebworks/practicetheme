@@ -13,12 +13,14 @@ function roofpro_files() {
         'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css'
     );
 
-    wp_enqueue_style(
-        'roofpro-style',
-        get_theme_file_uri('/style/roofpro.css')
+   
+   wp_enqueue_style(
+      'custom-style',
+        get_stylesheet_directory_uri() . '/style/roofpro.css',
+        array(),
+        time()
     );
-
-}
+    }
 
 add_action('wp_enqueue_scripts', 'roofpro_files');
 
@@ -36,3 +38,5 @@ function roofpro_theme_setup() {
 }
 
 add_action('after_setup_theme', 'roofpro_theme_setup');
+
+/* TEST SANJANA 123 */

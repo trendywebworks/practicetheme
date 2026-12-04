@@ -30,21 +30,18 @@
       ));
     ?>
 
-    <div class="nav-button">
+   <div class="nav-button">
 
         <a href="#contact" class="nav-btn-1">
-            <b>Book inspection</b>
-            
-            <i class="bi bi-arrow-up-right"> </i>
-           
+            Book inspection
+            <i class="bi bi-arrow-up-right"> </i>   
         </a>
 
-        <a href="#contact" class="nav-btn-2">
-            <div class="circle-2">
-                <i class="bi bi-telephone-plus"></i>
-            </div>
-            <b>1234567890</b>
+        <a href="#contact" class="nav-btn-1 blue-btn">
+            <i class="bi bi-telephone-plus"></i>
+            1234567890
         </a>
+
 
     </div>
 

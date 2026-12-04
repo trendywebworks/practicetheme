@@ -87,51 +87,30 @@ nav {
     display: flex;
     gap: 10px;
 }
-.nav-btn-1 {
-    height: 50px;
+.nav-btn-1 { 
     background: #f6a800;
     color: white;
-    padding: 12px 22px;
+    padding: 6px 22px;
     border-radius: 25px;
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: 500;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
 }
 
-.nav-btn-1 i {
-    padding: 9px 12px;
-    border: 1px solid black;
-    border-radius: 50%;
-    background-color: white;
-    color: white;
-}
-
-.nav-btn-2 {
-    height: 50px;
+.blue-btn{
     background: #23226e;
     color: white;
-    padding: 12px 22px;
-    border-radius: 25px;
-    font-size: 13px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px
 }
 
-
-.circle-2 {
-  width: 30px;
-  height: 30px;
-  background-color: white;
-  color: black;
-  border-radius: 50px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
- 
+.nav-btn-1 i,
+.nav-btn-2 i {
+    padding: 9px 12px;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
 }
 
 /*hero-section*/
