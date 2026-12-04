@@ -104,7 +104,7 @@ $hero_image = get_field('hero_background_image');
 
         <div class="experience-button">
                  
-          <a href="#contact" class="experience-btn">see my insurance and references <div class="circle-1"> <i class="bi bi-arrow-up-right"></i> </div> </a>
+          <a href="#contact" class="nav-btn-1"> see my insurance and references <i class="bi bi-arrow-up-right"></i> </a>
 
         </div>
 
@@ -112,14 +112,14 @@ $hero_image = get_field('hero_background_image');
 
         <div class="stats">
             <div>
-                <strong>500<span style="color: gold; font-size: 30px;">+</span></strong>
-                <span>Jobs Done</span>
+                <strong>500<span>+</span></strong>
+                <div class="star-small">Jobs Done</div>
             </div>
             <hr>
 
             <div>
-                <strong>92<span style="color: gold; font-size: 30px;">+</span></strong>
-                <span>Roofing avwards</span>
+                <strong>92<span>+</span></strong>
+                <div class="star-small">Roofing avwards</div>
             </div>
             <hr>
 
