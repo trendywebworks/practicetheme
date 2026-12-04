@@ -23,19 +23,14 @@ $hero_image = get_field('hero_background_image');
     ?>
 
         <div class="hero-buttons">
-
-            <a href="#contact" class="hero-btn-1">
-                <b>Get a Quote</b>
-                <div class="circle-1">
-                    <i class="bi bi-arrow-up-right"></i>
-                </div>
+            <a href="#contact" class="nav-btn-1">
+                Geet Quote
+                <i class="bi bi-arrow-up-right"></i>   
             </a>
 
-            <a href="#contact" class="hero-btn-2">
-                <b>Call Me Now</b>
-                <div class="circle-1">
-                    <i class="bi bi-arrow-up-right"></i>
-                </div>
+            <a href="#contact" class="nav-btn-1">
+                Call Me Now
+                <i class="bi bi-arrow-up-right"></i>
             </a>
 
         </div>
