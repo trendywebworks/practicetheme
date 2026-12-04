@@ -406,18 +406,6 @@ nav {
     margin: 30px 30px 45px 0;
     display: flex;
 }
-.experience-btn {
-    background: #f6a800;
-    color: rgb(249, 245, 245);
-    font-size: 20px;
-    padding: 12px 22px;
-    border-radius: 25px;
-    font-size: 13px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-}
 
 .stats {
     display: flex;
@@ -435,7 +423,12 @@ nav {
     color: #3a2c61;
 }
 
-.stats span {
+.star span{
+    color: gold;
+    font-size: 30px;
+}
+
+.star-small{
     font-size: 11px;
     color: #777;
     padding-top: 10px;
