@@ -109,7 +109,12 @@ nav {
 }
 
 .blue-btn{
-    background: white;
+    background: #23226e;
+    color: white;
+}
+
+.nav-btn-2 i {
+    background-color: white;
     color: black;
 }
 
