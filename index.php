@@ -63,7 +63,7 @@ $hero_image = get_field('hero_background_image');
 <section class="experience">
 
     <div class="experience-image">
-        <img src="image/img1.jpg"
+        <img src="<?php echo get_template_directory_uri(); ?>/image/img1.jpg" alt="img" class="img">
              alt="Roofing worker">
 
              <div class="experience-abs-box-1">
@@ -140,7 +140,7 @@ $hero_image = get_field('hero_background_image');
     <div class="section-heading">
 
         <div class="section-heading-box"><p class="small-heading-text">services</p>
-        <h2 style="font-size: 50px;">Roofing Services<br>You Can Trust</h2>
+        <h2>Roofing Services<br>You Can Trust</h2>
         </div>
         
 
