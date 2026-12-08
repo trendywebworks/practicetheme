@@ -439,7 +439,6 @@ nav {
     color: white;
 }
 .section-heading-box p{
-    color: gold;
     padding: 50px 0 10px 50px;
 }
 
@@ -449,10 +448,9 @@ nav {
 }
 
 .service-grid {
-    margin: 50px;
     display: grid;
     grid-template-columns: auto auto auto auto;
-    gap: 20px;
+    gap: 10px;
 }
 
 .service-card {
@@ -519,7 +517,7 @@ nav {
 
 .service-card-1{
     height: 400px;
-    width: 500px;
+    width: 450px;
     background-image: url("../image/img9.jpg");
     background-size: cover;
     border-radius: 15px;
@@ -542,7 +540,7 @@ nav {
     background: #192d4d;
     position: absolute;
     left: 40px;
-    bottom: 90px;
+    bottom: 110px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -558,10 +556,6 @@ nav {
     background: #edf3f9;
     padding: 55px;
     text-align: center;
-}
-
-.section-heading span{
-    color: gold;
 }
 
 .section-heading h2{
@@ -684,11 +678,14 @@ sub {
     background-repeat: no-repeat;
     border-radius: 50px;
     color: white;
-    text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 45px 60px;
+}
+
+.mini-cta div{
+    text-align: center;
 }
 
 .mini-cta span{
@@ -703,6 +700,10 @@ sub {
 .mini-cta p {
     color: #ccd4df;
     margin-bottom: 20px;
+}
+
+.mini-cta-btn{
+    width: 180px;
 }
 
 /* PROJECTS */
