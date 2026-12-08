@@ -75,7 +75,8 @@ $hero_image = get_field('hero_background_image');
                 <div class="experience-abs-box-2-text"> <h2>18+</h2>
                    <p>years experience of leadders</p>
                 </div>
-                
+            </div> 
+              
              <div class="experience-abs-box-3"> <i class="bi bi-house-heart"></i></div>
     </div>
 
