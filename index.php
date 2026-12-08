@@ -83,7 +83,7 @@ $hero_image = get_field('hero_background_image');
 
     <div class="experience-text">
 
-        <p class="section-small" style="color: gold;">about</p>
+        <p class="small-heading-text">about</p>
 
         <h2>
             Proven Roofing<br>
@@ -232,9 +232,9 @@ $hero_image = get_field('hero_background_image');
                 <p><i class="bi bi-check-lg"></i>Basic maintenance</p>
                 <p><i class="bi bi-check-lg"></i>Minor repairs</p>
 
-                <a href="#contact" class="nav-btn-1 price-card">
-                 Book Now
-                 <i class="bi bi-arrow-up-right"> </i>   
+                <a href="#contact" class="nav-btn-1">
+                  Book Now
+                  <i class="bi bi-arrow-up-right"> </i>   
                 </a>
             </div>
             
@@ -318,7 +318,7 @@ $hero_image = get_field('hero_background_image');
         <p style="color: black;"><b>QUOTE REQUEST</b></p>
         <h2>Planning a Re-Roof?</h2>
         <p style="color: black;">small re-roofs(garages/porches) start at <span>$385/sq</span> (materials+labor).</p>
-            <a href="#contact" class="nav-btn-1 price-card">
+           <a href="#contact" class="nav-btn-1">
                 Book Now
                 <i class="bi bi-arrow-up-right"> </i>   
             </a>
