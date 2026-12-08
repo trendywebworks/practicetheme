@@ -100,8 +100,7 @@ nav {
     gap: 10px;
 }
 
-.nav-btn-1 i,
-.nav-btn-2 i {
+.nav-btn-1 i {
     padding: 9px 12px;
     border-radius: 50%;
     background-color: #23226e;
@@ -113,7 +112,7 @@ nav {
     color: white;
 }
 
-.nav-btn-2 i {
+.blue-btn i {
     background-color: white;
     color: black;
 }
@@ -250,7 +249,7 @@ nav {
 
 .experience {
     position: relative;
-    width: 1450px;
+    width: 90%;
     background: white;
     display: flex;
     align-items: center;
@@ -791,10 +790,10 @@ sub {
     color: white;
 }
 
-.section-small{
-    font-size: 10px;
+.small-heading-text{
+    font-size: 15px;
     color: #f6a800;
-    padding-bottom: 30px;
+    padding-bottom: 20px;
 }
 
 .people-circles {
