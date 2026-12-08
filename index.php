@@ -139,7 +139,7 @@ $hero_image = get_field('hero_background_image');
 
     <div class="section-heading">
 
-        <div class="section-heading-box"><p>services</p>
+        <div class="section-heading-box"><p class="small-heading-text">services</p>
         <h2 style="font-size: 50px;">Roofing Services<br>You Can Trust</h2>
         </div>
         
@@ -209,7 +209,7 @@ $hero_image = get_field('hero_background_image');
 <section class="pricing" id="pricing">
 
     <div class="section-heading">
-        <span>PRICING</span>
+        <span class="small-heading-text">PRICING</span>
         <h2>Professional Roofing &<br>Transparent Pricing</h2>
         <p></p>
     </div>
@@ -318,7 +318,7 @@ $hero_image = get_field('hero_background_image');
         <p style="color: black;"><b>QUOTE REQUEST</b></p>
         <h2>Planning a Re-Roof?</h2>
         <p style="color: black;">small re-roofs(garages/porches) start at <span>$385/sq</span> (materials+labor).</p>
-           <a href="#contact" class="nav-btn-1">
+           <a href="#contact" class="nav-btn-1 mini-cta-btn">
                 Book Now
                 <i class="bi bi-arrow-up-right"> </i>   
             </a>
@@ -332,7 +332,7 @@ $hero_image = get_field('hero_background_image');
 <section class="projects" id="projects">
 
     <div class="section-heading">
-        <p>OUR WORK</p>
+        <p class="small-heading-text">OUR WORK</p>
         <h2>Expert Roofing Projects<br>Completed in Dallas</h2>
     </div>
 
