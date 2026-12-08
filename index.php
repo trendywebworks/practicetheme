@@ -12,15 +12,15 @@ $hero_image = get_field('hero_background_image');
     <div class="hero-content">
 
        <?php
-    if ( have_posts() ) :
+      if ( have_posts() ) :
         while ( have_posts() ) :
             the_post();
 
             the_content();
 
         endwhile;
-    endif;
-    ?>
+      endif;
+     ?>
 
         <div class="hero-buttons">
             <a href="#contact" class="nav-btn-1">
@@ -28,7 +28,7 @@ $hero_image = get_field('hero_background_image');
                 <i class="bi bi-arrow-up-right"></i>   
             </a>
 
-            <a href="#contact" class="nav-btn-1">
+            <a href="#contact" class="nav-btn-1 white-btn">
                 Call Me Now
                 <i class="bi bi-arrow-up-right"></i>
             </a>
@@ -232,7 +232,7 @@ $hero_image = get_field('hero_background_image');
                 <p><i class="bi bi-check-lg"></i>Basic maintenance</p>
                 <p><i class="bi bi-check-lg"></i>Minor repairs</p>
 
-                <a href="#contact" class="nav-btn-1">
+                <a href="#contact" class="nav-btn-1 price-card">
                  Book Now
                  <i class="bi bi-arrow-up-right"> </i>   
                 </a>
@@ -318,7 +318,7 @@ $hero_image = get_field('hero_background_image');
         <p style="color: black;"><b>QUOTE REQUEST</b></p>
         <h2>Planning a Re-Roof?</h2>
         <p style="color: black;">small re-roofs(garages/porches) start at <span>$385/sq</span> (materials+labor).</p>
-            <a href="#contact" class="nav-btn-1">
+            <a href="#contact" class="nav-btn-1 price-card">
                 Book Now
                 <i class="bi bi-arrow-up-right"> </i>   
             </a>
