@@ -76,7 +76,7 @@ $hero_image = get_field('hero_background_image');
                    <p>years experience of leadders</p>
                 </div>
             </div> 
-              
+
              <div class="experience-abs-box-3"> <i class="bi bi-house-heart"></i></div>
     </div>
 
@@ -153,16 +153,16 @@ $hero_image = get_field('hero_background_image');
 
     <div class="service-grid">
 
-        <a class="service-card">
+        <div class="service-card">
             <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>
 
             <div class="service-card-box">
                 <h3>Roof Installation</h3>
                 <p>Professional installation with quality materials.</p>
             </div> 
-        </a>
+        </div>
 
-        <a class="service-card">
+        <div class="service-card-1">
             <a href="#contact" class="nav-btn-1 service-card-btn-1">
                Book Now
                <i class="bi bi-arrow-up-right"> </i>   
@@ -173,7 +173,7 @@ $hero_image = get_field('hero_background_image');
                 <h3>Roof Repair</h3>
                 <p>Fast and reliable repairs for damaged roofs nd reliable repairs for damaged .</p>
             </div>
-        </a>
+        </div>
 
         <div class="service-card">
             <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>

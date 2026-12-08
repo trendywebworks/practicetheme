@@ -462,7 +462,6 @@ nav {
     display: flex;
     align-items: end;
     position: relative;
-    text-decoration: none;
 }
 
 .service-card-box{
