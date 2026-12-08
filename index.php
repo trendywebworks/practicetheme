@@ -63,22 +63,20 @@ $hero_image = get_field('hero_background_image');
 <section class="experience">
 
     <div class="experience-image">
-        <img src="<?php echo get_template_directory_uri(); ?>/image/img1.jpg" alt="img" class="img">
-             alt="Roofing worker">
+           <img src="<?php echo get_template_directory_uri(); ?>/image/img1.jpg" alt="Roofing-worker">
 
-             <div class="experience-abs-box-1">
+            <div class="experience-abs-box-1">
                 <div class="experience-abs-box-1-smallbox"> <i class="bi bi-chat-quote"></i></div>
-                 <p>"if i wouldn't put it on my own home, i won.t put it on yours."</p> </div>
+                 <p>"if i wouldn't put it on my own home, i won.t put it on yours."</p>
+            </div>
 
-             <div class="experience-abs-box-2">
-                <div class="experience-abs-box-2-smallbox"> <i class="bi bi-microsoft-teams"></i> </div>
+            <div class="experience-abs-box-2">
+                <div class="experience-abs-box-2-smallbox"> <i class="bi bi-microsoft-teams"></i></div>
                 <div class="experience-abs-box-2-text"> <h2>18+</h2>
                    <p>years experience of leadders</p>
                 </div>
-                   
-                </div>
-
-             <div class="experience-abs-box-3"> <i class="bi bi-house-heart"></i> </div>
+                
+             <div class="experience-abs-box-3"> <i class="bi bi-house-heart"></i></div>
     </div>
 
     <div class="experience-text">
@@ -154,17 +152,16 @@ $hero_image = get_field('hero_background_image');
 
     <div class="service-grid">
 
-        <div class="service-card">
+        <a class="service-card">
             <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>
 
             <div class="service-card-box">
                 <h3>Roof Installation</h3>
                 <p>Professional installation with quality materials.</p>
-            </div>
-            
-        </div>
+            </div> 
+        </a>
 
-        <div class="service-card-1">
+        <a class="service-card">
             <a href="#contact" class="nav-btn-1 service-card-btn-1">
                Book Now
                <i class="bi bi-arrow-up-right"> </i>   
@@ -175,8 +172,7 @@ $hero_image = get_field('hero_background_image');
                 <h3>Roof Repair</h3>
                 <p>Fast and reliable repairs for damaged roofs nd reliable repairs for damaged .</p>
             </div>
-           
-        </div>
+        </a>
 
         <div class="service-card">
             <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>
