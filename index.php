@@ -339,25 +339,25 @@ $hero_image = get_field('hero_background_image');
     <div class="project-grid">
 
         <div class="project-card">
-            <img src="image/img2.avif">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img2.jpg" alt="img" class="img">
             <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
             <h3>Full Roof Replacement</h3>
         </div>
 
         <div class="project-card">
-            <img src="image/img3.avif">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img3.jpg" alt="img" class="img">
             <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
             <h3>Storm Damage Roof Repair</h3>
         </div>
 
         <div class="project-card">
-            <img src="image/img4.avif">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img4.jpg" alt="img" class="img">
             <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
             <h3>Brick Chimney Re-Roof</h3>
         </div>
 
         <div class="project-card">
-            <img src="image/img5.avif">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img5.jpg" alt="img" class="img">
             <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
             <h3>Shingle Roof Replacement</h3>
         </div>
@@ -394,10 +394,10 @@ $hero_image = get_field('hero_background_image');
 
         <div class="people-circles">
             <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-            <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
-            <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
-            <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
-            <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
         </div>
     </div>
 
