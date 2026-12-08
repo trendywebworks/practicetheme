@@ -393,7 +393,7 @@ $hero_image = get_field('hero_background_image');
        
 
         <div class="people-circles">
-            <img src="<?php echo get_template_directory_uri('/practicetheme/image/img6.jpg'); ?>" alt="img" class="img">
+            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
             <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
             <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
             <div class="circle"><img src="image/img6.jpg" alt="img" class="img"></div>
