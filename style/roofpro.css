@@ -299,7 +299,7 @@ nav {
 
 .experience-abs-box-2{
     position: absolute;
-    bottom: 10px;
+    bottom: 70px;
     right: 300px;
     height: 170px;
     width: 160px;
@@ -560,7 +560,7 @@ nav {
 
 .section-heading h2{
     font-size: 50px;
-    padding-top: 40px;
+    /*padding-top: 40px;*/
     padding-bottom: 30px;
 }
 
@@ -678,14 +678,14 @@ sub {
     background-repeat: no-repeat;
     border-radius: 50px;
     color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    text-align: center;
     padding: 45px 60px;
 }
 
 .mini-cta div{
     text-align: center;
+    display: inline-block;
+    align-items: center;
 }
 
 .mini-cta span{
@@ -704,6 +704,7 @@ sub {
 
 .mini-cta-btn{
     width: 180px;
+    margin: 0 auto;
 }
 
 /* PROJECTS */
@@ -711,6 +712,7 @@ sub {
 .projects {
     background: white;
     padding: 55px;
+    width: 90%;
 }
 
 .section-heading p{
