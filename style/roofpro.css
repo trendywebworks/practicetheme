@@ -249,14 +249,12 @@ nav {
 
 .experience {
     position: relative;
-    width: 90%;
     background: white;
     display: flex;
     align-items: center;
     padding: 40px;
     gap: 50px;
     width: 100%;
-    height: 600px;
 }
 
 .experience-image {
@@ -377,11 +375,11 @@ nav {
     margin-bottom: 15px;
 }
 
-.experience-text > p {
+/*.experience-text > p {
     color: #827f6c;
     line-height: 1.6;
     margin-bottom: 20px;
-}
+}*/
 
 .experience-button{
     margin: 30px 30px 45px 0;
@@ -419,7 +417,7 @@ nav {
 /*SERVICES*/
 
 .services {
-    width: 1450px;
+    width: 90%;
     margin: 70px;
     border-radius: 50px;
     background: #192d4d;
@@ -555,7 +553,7 @@ nav {
 /*PRICING*/
 
 .pricing {
-    width: 1450px;
+    width: 90%;
     border-radius: 50px;
     background: #edf3f9;
     padding: 55px;
@@ -678,7 +676,7 @@ sub {
 /* MINI CTA */
 
 .mini-cta {
-    width: 1450px;
+    width: 90%;
     margin-top: 40px ;
     background-image: url(https://roofing-london.co.uk/wp-content/uploads/2023/04/Roofing-repairs-experts.jpg);
     background-size: cover;
@@ -749,7 +747,7 @@ sub {
 /* TESTIMONIAL */
 
 .testimonial {
-    width: 1250px;
+    width: 90%;
     height: 500px;
     border-radius: 50px;
     background: #192d4d;
@@ -851,7 +849,7 @@ sub {
 /*FAQ*/
 
 .FAQ{
-    width: 1250px;
+    width: 90%;
     margin: 20px;
     border-radius: 50px;
     padding: 45px;
@@ -923,7 +921,7 @@ sub {
 .final-cta {
     height: 450px;
     margin: 30px;
-    width: 1250px;
+    width: 90%;
     border-radius: 50px;
     background: #f8efe1;
     display: flex;
@@ -967,7 +965,7 @@ sub {
 /*FOOTER*/
 
 footer {
-    width: 1250px;
+    width: 90%;
     border-radius: 50px;
     background: #192d4d;
     color: white;
