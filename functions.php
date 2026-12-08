@@ -19,6 +19,25 @@ function roofpro_files() {
 }
 add_action('wp_enqueue_scripts', 'roofpro_files');
 
+function enqueue_bootstrap_js() {
+    wp_enqueue_script(
+        'bootstrap-js',
+        'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js',
+        array(),
+        null,
+        true
+    );
+}
+add_action('wp_enqueue_scripts', 'enqueue_bootstrap_js');
+
+function bootstrap_js_attributes($tag, $handle, $src) {
+    if ('bootstrap-js' === $handle) {
+        $tag = '<script type="module" src="' . esc_url($src) . '" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>';
+    }
+    return $tag;
+}
+add_filter('script_loader_tag', 'bootstrap_js_attributes', 10, 3);
+
 
 function roofpro_theme_setup() {
     add_theme_support('title-tag');
