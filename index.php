@@ -7,6 +7,7 @@ $hero_image = get_field('hero_background_image');
 
 <style>
 .section-hero {
+    width: 100%;
     padding:150px 0;    
 }
 </style>
@@ -15,8 +16,11 @@ $hero_image = get_field('hero_background_image');
 <section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;
 ">
     <div class="container">
-        <div class="row justify-content-center">
+        <div class="row align-items-center">
             <div class="col">
+                <h1>Roofing Solutions for Every Home.</h1>
+                <p>fast leadk fixes, small repairs, and hones re-roofs. you'll deal with me personally, form inspection to the final swip.</p>
+                
                 <div class="hero-buttons">
                     <a href="#contact" class="nav-btn-1">
                         Geet Quote
