@@ -78,9 +78,13 @@ $hero_image = get_field('hero_background_image');
 
             <div class="col-5 experience-image">
 <<<<<<< HEAD
+<<<<<<< HEAD
                 <img src="<?php echo get_template_directory_uri(); ?>/image/img1.avif" alt="img">
 =======
                 <img src="image/img1.jpg" alt="Roofing-worker">
+>>>>>>> hero-fix
+=======
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img1.jpg" alt="img">
 >>>>>>> hero-fix
 
                     <div class="experience-abs-box-1">
