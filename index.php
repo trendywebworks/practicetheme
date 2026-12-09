@@ -115,13 +115,11 @@ $hero_image = get_field('hero_background_image');
                         <strong>500<span>+</span></strong>
                         <p>Jobs Done</p>
                     </div>
-                    <hr>
 
                     <div class="stat-item">
                         <strong>92<span>+</span></strong>
                         <p>Roofing avwards</p>
                     </div>
-                    <hr>
 
                     <div class="stat-item">
                         <strong>100<span>%</span></strong>
