@@ -77,7 +77,11 @@ $hero_image = get_field('hero_background_image');
         <div class="row align-items-center">
 
             <div class="col-5 experience-image">
+<<<<<<< HEAD
                 <img src="<?php echo get_template_directory_uri(); ?>/image/img1.avif" alt="img">
+=======
+                <img src="image/img1.jpg" alt="Roofing-worker">
+>>>>>>> hero-fix
 
                     <div class="experience-abs-box-1">
                         <i class="bi bi-chat-quote"></i>
