@@ -76,7 +76,7 @@ $hero_image = get_field('hero_background_image');
     <div class="container">
         <div class="row align-items-center">
 
-            <div class="col-5 experience-image" style="border: 1px solid black;">
+            <div class="col-5 experience-image">
                 <img src="image/img1.jpg" alt="Roofing-worker">
 
                     <div class="experience-abs-box-1">
@@ -87,7 +87,7 @@ $hero_image = get_field('hero_background_image');
 
             <div class="col-1"> </div>
 
-            <div class="col-6 experience-text" style="border: 1px solid black;">
+            <div class="col-6 experience-text">
 
                 <p class="small-heading-text">about</p>
 
