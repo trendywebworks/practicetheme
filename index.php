@@ -7,14 +7,15 @@ $hero_image = get_field('hero_background_image');
 
 <style>
 .section-hero {
-    padding:100px 0;
+    padding:150px 0;    
 }
 </style>
 
 
-<section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;">
+<section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;
+">
     <div class="container">
-        <div class="row">
+        <div class="row justify-content-center">
             <div class="col">
                 <div class="hero-buttons">
                     <a href="#contact" class="nav-btn-1">
