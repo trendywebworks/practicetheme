@@ -1,11 +1,59 @@
 <?php get_header(); ?>
 
 <!--hero-section-->
-
-
 <?php
 $hero_image = get_field('hero_background_image');
 ?>
+
+<style>
+.section-hero {
+    padding:100px 0;
+}
+</style>
+
+
+<section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="hero-buttons">
+                    <a href="#contact" class="nav-btn-1">
+                        Geet Quote
+                        <i class="bi bi-arrow-up-right"></i>   
+                    </a>
+
+                    <a href="#contact" class="nav-btn-1 white-btn">
+                        Call Me Now
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+                </div>
+                <!-- hero buttons ends here -->
+            </div>
+
+            <div class="col">
+                <div class="hero-boxes">
+                    <div class="abs-box-1">
+                        <div><i class="bi bi-snow3"></i></div>
+                        clean jobsite<br> promise
+                    </div>
+
+                    <div class="abs-box-2">
+                        <div><i class="bi bi-globe2"></i></div>
+                        clean jobsite<br> promise
+                    </div>
+
+                    <div class="abs-box-3">
+                        <div><i class="bi bi-calendar-date"></i></div>
+                        clean jobsite<br> promise
+                    </div>
+                </div>
+                <!-- hero boxes ends here -->
+            </div>
+        </div>
+    </div>
+    <!-- container ends here -->
+</section>
+
 
 <section class="hero" style="background-image: url('<?php echo esc_url($hero_image); ?>');">
 
