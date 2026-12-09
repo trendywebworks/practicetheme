@@ -307,6 +307,7 @@
 
 .experience-btn{
     width: 300px;
+    margin-top: 10px;
 }
 
 .stats {
@@ -315,9 +316,11 @@
     margin: 25px;
 }
 
-.stats div {
+.stat-item {
     display: flex;
     flex-direction: column;
+    padding-right: 15px;
+    border-right: 1px solid black;
 }
 
 .stats strong {
@@ -329,6 +332,10 @@
     font-size: 30px;
     color: gold;
     padding-top: 10px;
+}
+
+.stat-item p{
+    margin-bottom: 0;
 }
 
 
