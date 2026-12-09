@@ -13,12 +13,12 @@ $hero_image = get_field('hero_background_image');
 .section-hero h1 {
     font-size:100px;
     color:#fff;
-    margin:0 0 50px 0;
+    margin:0 0 20px 0;
 }
 .section-hero p {
     font-size:16px;
     color:#fff;
-    margin:0 0 50px 0;
+    margin:0 0 20px 0;
 }
 </style>
 
@@ -27,7 +27,7 @@ $hero_image = get_field('hero_background_image');
 ">
     <div class="container">
         <div class="row align-items-center">
-            <div class="col">
+            <div class="col-6">
                 <h1>Roofing Solutions for Every Home.</h1>
                 <p>fast leadk fixes, small repairs, and hones re-roofs. you'll deal with me personally, form inspection to the final swip.</p>
                 
@@ -45,7 +45,9 @@ $hero_image = get_field('hero_background_image');
                 <!-- hero buttons ends here -->
             </div>
 
-            <div class="col">
+            <div class="col-2"></div>
+
+            <div class="col-4">
                 <div class="hero-boxes">
                     <div class="abs-box-1">
                         <div><i class="bi bi-snow3"></i></div>
@@ -69,60 +71,7 @@ $hero_image = get_field('hero_background_image');
     <!-- container ends here -->
 </section>
 
-
-<section class="hero" style="background-image: url('<?php echo esc_url($hero_image); ?>');">
-
-    <div class="hero-content">
-
-       <?php
-      if ( have_posts() ) :
-        while ( have_posts() ) :
-            the_post();
-
-            the_content();
-
-        endwhile;
-      endif;
-     ?>
-
-        <div class="hero-buttons">
-            <a href="#contact" class="nav-btn-1">
-                Geet Quote
-                <i class="bi bi-arrow-up-right"></i>   
-            </a>
-
-            <a href="#contact" class="nav-btn-1 white-btn">
-                Call Me Now
-                <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="hero-boxes">
-
-        <div class="abs-box-1">
-            <div><i class="bi bi-snow3"></i></div>
-            clean jobsite<br> promise
-        </div>
-
-        <div class="abs-box-2">
-            <div><i class="bi bi-globe2"></i></div>
-            clean jobsite<br> promise
-        </div>
-
-        <div class="abs-box-3">
-            <div><i class="bi bi-calendar-date"></i></div>
-            clean jobsite<br> promise
-        </div>
-
-    </div>
-
-</section>
-
 <!--EXPERIENCE-->
-
 <section class="experience">
 
     <div class="experience-image">
