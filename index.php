@@ -23,8 +23,7 @@ $hero_image = get_field('hero_background_image');
 </style>
 
 
-<section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;
-">
+<section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;">
     <div class="container">
         <div class="row align-items-center">
             <div class="col-6">
@@ -72,77 +71,73 @@ $hero_image = get_field('hero_background_image');
 </section>
 
 <!--EXPERIENCE-->
-<section class="experience">
 
-    <div class="experience-image">
-           <img src="<?php echo get_template_directory_uri(); ?>/image/img1.jpg" alt="Roofing-worker">
+<section class="section-experience">
+    <div class="container">
+        <div class="row align-items-center">
 
-            <div class="experience-abs-box-1">
-                <div class="experience-abs-box-1-smallbox"> <i class="bi bi-chat-quote"></i></div>
-                 <p>"if i wouldn't put it on my own home, i won.t put it on yours."</p>
+            <div class="col-5 experience-image" style="border: 1px solid black;">
+                <img src="image/img1.jpg" alt="Roofing-worker">
+
+                    <div class="experience-abs-box-1">
+                        <i class="bi bi-chat-quote"></i>
+                        <p>"if i wouldn't put it on my own home, i won.t put it on yours."</p>
+                    </div>
             </div>
 
-            <div class="experience-abs-box-2">
-                <div class="experience-abs-box-2-smallbox"> <i class="bi bi-microsoft-teams"></i></div>
-                <div class="experience-abs-box-2-text"> <h2>18+</h2>
-                   <p>years experience of leadders</p>
+            <div class="col-1"> </div>
+
+            <div class="col-6 experience-text" style="border: 1px solid black;">
+
+                <p class="small-heading-text">about</p>
+
+                <h2>
+                    Proven Roofing<br>
+                    Experience You Can<br>
+                    See in Every Detail
+                </h2>
+
+                <p>
+                    i'm jack,
+                    We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful
+                    roofing solutions. We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful. <br><br>
+                    roofing solutions. We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful
+                    roofing solutions.
+                </p>
+
+                <a href="#contact" class="nav-btn-1 experience-btn"> see my insurance and references <i class="bi bi-arrow-up-right"></i> </a>
+            
+                <div class="stats">
+                    <div class="stat-item">
+                        <strong>500<span>+</span></strong>
+                        <p>Jobs Done</p>
+                    </div>
+                    <hr>
+
+                    <div class="stat-item">
+                        <strong>92<span>+</span></strong>
+                        <p>Roofing avwards</p>
+                    </div>
+                    <hr>
+
+                    <div class="stat-item">
+                        <strong>100<span>%</span></strong>
+                        <p>client satisfaction</p>
+                    </div>
                 </div>
-            </div> 
 
-             <div class="experience-abs-box-3"> <i class="bi bi-house-heart"></i></div>
-    </div>
+                <i class="bi bi-house-heart house"></i>
 
-    <div class="experience-text">
-
-        <p class="small-heading-text">about</p>
-
-        <h2>
-            Proven Roofing<br>
-            Experience You Can<br>
-            See in Every Detail
-        </h2>
-
-        <p>
-            i'm jack,
-            We combine years of experience with modern
-            techniques to provide strong, safe and beautiful
-            roofing solutions. We combine years of experience with modern
-            techniques to provide strong, safe and beautiful. <br><br>
-            roofing solutions. We combine years of experience with modern
-            techniques to provide strong, safe and beautiful
-            roofing solutions.
-        </p>
-
-        <div class="experience-button">
-                 
-          <a href="#contact" class="nav-btn-1"> see my insurance and references <i class="bi bi-arrow-up-right"></i> </a>
-
-        </div>
-
-
-
-        <div class="stats">
-            <div>
-                <strong>500<span>+</span></strong>
-                <div class="star-small">Jobs Done</div>
-            </div>
-            <hr>
-
-            <div>
-                <strong>92<span>+</span></strong>
-                <div class="star-small">Roofing avwards</div>
-            </div>
-            <hr>
-
-            <div>
-                <strong>100<span style="color: gold; font-size: 30px;">%</span></strong>
-                <span>client satisfaction</span>
             </div>
         </div>
-
-    </div>
+     
+    </div>        
 
 </section>
+
 
 <!--SERVICES-->
 
