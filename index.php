@@ -10,6 +10,16 @@ $hero_image = get_field('hero_background_image');
     width: 100%;
     padding:150px 0;    
 }
+.section-hero h1 {
+    font-size:100px;
+    color:#fff;
+    margin:0 0 50px 0;
+}
+.section-hero p {
+    font-size:16px;
+    color:#fff;
+    margin:0 0 50px 0;
+}
 </style>
 
 
