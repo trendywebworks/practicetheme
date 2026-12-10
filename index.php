@@ -140,65 +140,69 @@ $hero_image = get_field('hero_background_image');
 
 <!--SERVICES-->
 
-<section class="services" id="services">
+<section class="section-services" id="services">
+    <div class="container">
 
-    <div class="section-heading">
+        <div class="row align-items-center mb-5">
 
-        <div class="section-heading-box"><p class="small-heading-text">services</p>
-        <h2>Roofing Services<br>You Can Trust</h2>
-        </div>
-        
-
-        <div class="section-heading-box"><p class="text">i'm jack,
-            We combine years of experience with modern
-            techniques to provide strong, safe and beautiful
-            roofing solutions. We combine years of experience with modern
-            techniques to provide strong, safe and beautiful. </p>
-        </div>
-    </div>
-
-    <div class="service-grid">
-
-        <div class="service-card">
-            <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>
-
-            <div class="service-card-box">
-                <h3>Roof Installation</h3>
-                <p>Professional installation with quality materials.</p>
-            </div> 
-        </div>
-
-        <div class="service-card-1">
-            <a href="#contact" class="nav-btn-1 service-card-btn-1">
-               Book Now
-               <i class="bi bi-arrow-up-right"> </i>   
-            </a>
-            <div class="service-card-circle-1"> <i class="bi bi-cone-striped"></i> </div>
-
-            <div class="service-card-box">
-                <h3>Roof Repair</h3>
-                <p>Fast and reliable repairs for damaged roofs nd reliable repairs for damaged .</p>
-            </div>
-        </div>
-
-        <div class="service-card">
-            <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>
-
-            <div class="service-card-box">
-                <h3>Roof Replacement</h3>
-                <p>Complete roof replacement with durable materials.</p>
+            <div class="col-lg-6 section-heading-box">
+                <p class="small-heading-text">services</p>
+                <h2>Roofing Services<br>You Can Trust</h2>
             </div>
             
+
+            <div class="col-lg-6 section-heading-para">
+                <p>i'm jack,
+                    We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful
+                    roofing solutions. We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful.
+                </p>
+            </div>
         </div>
 
-        <div class="service-card">
-            <div class="service-card-circle"> <i class="bi bi-cone-striped"></i> </div>
+        <!-- Service Cards -->
 
-            <div class="service-card-box"s>
-                <h3>Roof Replacement</h3>
-                <p>Complete roof replacement with durable materials.</p>
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-card-box">
+                    <i class="bi bi-cone-striped"></i>
+                    <h3>Roof Installation</h3>
+                    <p>Professional installation with quality materials.</p>
+                </div>
             </div>
+
+            <div class="service-card featured-card">
+                   <a href="#contact" class="nav-btn-1">
+                        Book Now
+                        <i class="bi bi-arrow-up-right"></i>   
+                    </a>
+
+                <div class="service-card-box">
+                    <i class="bi bi-cone-striped"></i>
+                    <h3>Roof Repair</h3>
+                    <p>Fast and reliable repairs for damaged roofs nd reliable repairs for damaged,  with quality materials</p>
+                </div>
             
+            </div>
+
+            <div class="service-card">
+                <div class="service-card-box">
+                    <i class="bi bi-cone-striped"></i>
+                    <h3>Roof Replacement</h3>
+                    <p>Complete roof replacement with durable materials.</p>
+                </div>  
+            </div>
+
+            <div class="service-card">
+                <div class="service-card-box"s>
+                    <i class="bi bi-cone-striped"></i>
+                    <h3>Roof Replacement</h3>
+                    <p>Complete roof replacement with durable materials.</p>
+                </div>
+            </div>
+
         </div>
 
     </div>
