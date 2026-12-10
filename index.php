@@ -299,12 +299,9 @@ $hero_image = get_field('hero_background_image');
 
                         </ul>
 
-                        <a href="#contact" class="pricing-btn mt-auto">
-                            <span>Book Now</span>
-
-                            <span class="pricing-btn-circle">
-                                <i class="bi bi-arrow-up-right"></i>
-                            </span>
+                        <a href="#contact" class="nav-btn-1 pricing-btn mt-auto">
+                          Book Now
+                          <i class="bi bi-arrow-up-right"></i>   
                         </a>
 
                     </div>
@@ -342,12 +339,9 @@ $hero_image = get_field('hero_background_image');
 
                         </ul>
 
-                        <a href="#contact" class="pricing-btn mt-auto">
-                            <span>Book Now</span>
-
-                            <span class="pricing-btn-circle">
-                                <i class="bi bi-arrow-up-right"></i>
-                            </span>
+                         <a href="#contact" class="nav-btn-1 pricing-btn mt-auto">
+                          Book Now
+                          <i class="bi bi-arrow-up-right"></i>   
                         </a>
 
                     </div>
@@ -384,12 +378,9 @@ $hero_image = get_field('hero_background_image');
 
                         </ul>
 
-                        <a href="#contact" class="pricing-btn mt-auto">
-                            <span>Book Now</span>
-
-                            <span class="pricing-btn-circle">
-                                <i class="bi bi-arrow-up-right"></i>
-                            </span>
+                        <a href="#contact" class="nav-btn-1 pricing-btn mt-auto">
+                          Book Now
+                          <i class="bi bi-arrow-up-right"></i>   
                         </a>
 
                     </div>
