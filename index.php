@@ -173,7 +173,7 @@ $hero_image = get_field('hero_background_image');
             </div>
 
             <div class="service-card featured-card">
-                   <a href="#contact" class="nav-btn-1">
+                   <a href="#contact" class="nav-btn-1 featured-card-btn">
                         Book Now
                         <i class="bi bi-arrow-up-right"></i>   
                     </a>
