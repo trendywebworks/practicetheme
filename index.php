@@ -195,7 +195,7 @@ $hero_image = get_field('hero_background_image');
             </div>
 
             <div class="service-card">
-                <div class="service-card-box"s>
+                <div class="service-card-box">
                     <i class="bi bi-cone-striped"></i>
                     <h3>Roof Replacement</h3>
                     <p>Complete roof replacement with durable materials.</p>
