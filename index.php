@@ -215,7 +215,7 @@ $hero_image = get_field('hero_background_image');
 
 <section class="section-pricing" id="pricing">
 
-    <div class="container"></div>
+    <div class="container">
 
         <!-- Section Heading -->
         <div class="section-heading text-center mb-5">
@@ -396,22 +396,22 @@ $hero_image = get_field('hero_background_image');
 </section>
 
 
-
 <!--CTA BANNER-->
 
-
 <section class="mini-cta">
+    <div class="container">
 
-    <div>
-        <p style="color: black;"><b>QUOTE REQUEST</b></p>
-        <h2>Planning a Re-Roof?</h2>
-        <p style="color: black;">small re-roofs(garages/porches) start at <span>$385/sq</span> (materials+labor).</p>
-           <a href="#contact" class="nav-btn-1 mini-cta-btn">
-                Book Now
-                <i class="bi bi-arrow-up-right"> </i>   
-            </a>
-    </div>
+        <div>
+            <p style="color: black;"><b>QUOTE REQUEST</b></p>
+            <h2>Planning a Re-Roof?</h2>
+            <p style="color: black;">small re-roofs(garages/porches) start at <span>$385/sq</span> (materials+labor).</p>
+            <a href="#contact" class="nav-btn-1 mini-cta-btn">
+                    Book Now
+                    <i class="bi bi-arrow-up-right"> </i>   
+                </a>
+        </div>
 
+    </div>    
 </section>
 
 
