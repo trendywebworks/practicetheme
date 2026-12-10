@@ -341,137 +341,113 @@
 
  /*SERVICES*/
 
- .services {
-     width: 90%;
-     margin: 70px;
-     border-radius: 50px;
-     background: #192d4d;
-     color: white;
-     padding: 55px;
- }
+.section-services {
+    width: 95%;
+    margin: 70px;
+    border-radius: 50px;
+    background: #192d4d;
+    color: white;
+    padding: 55px;
+}
+ 
+ /*heading*/
+.services-heading {
+    text-align: left;
+    display: flex;
+}
 
- .services .section-heading {
-     text-align: left;
-     display: flex;
- }
+.section-heading-box p{
+    padding: 50px 0 10px 0;
+}
 
- .section-heading-box {
-     width: 48%;
- }
+.section-heading-box h2{
+    font-size: 50px;
+}
 
- .section-heading-box .text {
-     padding-top: 90px;
-     color: white;
- }
+ /*heading-para*/
+.section-heading-para p{
+    padding-top: 90px;
+    color: white;
+}
 
- .section-heading-box p {
-     padding: 50px 0 10px 50px;
- }
+ /*grid*/
+.service-grid {
+    margin: 50px 0;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr;
+    gap: 20px;
+}
 
- .section-heading-box h2 {
-     padding: 0 50px;
-     font-size: 50px;
- }
+.service-card {
+    height: 430px;
+    background-image: url("../image/img8.webp");
+    background-size: cover;
+    border-radius: 15px;
+    display: flex;
+    align-items: end;
+    position: relative;
+}
 
- .service-grid {
-     display: grid;
-     grid-template-columns: auto auto auto auto;
-     gap: 10px;
- }
+.service-card-box{
+    background-color: rgba(0,0,0,0.7);
+    border-radius: 15px;
+    padding: 15px;
+    margin: 7px;
+    position: relative;
+}
 
- .service-card {
-     height: 400px;
-     width: 250px;
-     background-image: url("../image/img8.webp");
-     background-size: cover;
-     border-radius: 15px;
-     display: flex;
-     align-items: end;
-     position: relative;
- }
+.service-card-box i{
+    position: absolute;
+    font-size: 30px;
+    top: -40px;
+    left: 30px;
+    padding: 9px 16px;
+    border-radius: 50%;
+    background-color: #f6a800;
+}
 
- .service-card-box {
-     background-color: rgba(0, 0, 0, 0.7);
-     border-radius: 15px;
-     padding: 15px;
-     margin: 10px;
- }
-
- .service-card h3 {
-     margin: 15px 10px 8px;
-     font-size: 17px;
- }
-
- .service-card-1 h3 {
-     margin: 15px 10px 8px;
-     font-size: 17px;
- }
-
- .service-card p {
-     color: #ccd4df;
-     font-size: 12px;
-     line-height: 1.5;
-     margin: 0 10px 15px;
- }
+.service-card-box h3 {
+    margin: 15px 10px 8px;
+    font-size: 17px;
+}
 
 
- .service-card-1 p {
-     color: #ccd4df;
-     font-size: 12px;
-     line-height: 1.5;
-     margin: 0 10px 15px;
- }
+.service-card-1 h3 {
+    margin: 15px 10px 8px;
+    font-size: 17px;
+}
 
- .service-card-circle {
-     height: 60px;
-     width: 60px;
-     border-radius: 50px;
-     background-color: gold;
-     color: white;
-     position: absolute;
-     left: 40px;
-     bottom: 110px;
-     display: flex;
-     justify-content: center;
-     align-items: center;
-     z-index: 1;
- }
+.service-card p {
+    color: #ccd4df;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 10px 15px;
+}
 
- .bi-cone-striped {
-     font-size: 30px;
- }
 
- .service-card-1 {
-     height: 400px;
-     width: 450px;
-     background-image: url("../image/img9.jpg");
-     background-size: cover;
-     border-radius: 15px;
-     display: flex;
-     flex-direction: column;
-     gap: 150px;
-     justify-content: end;
-     position: relative;
- }
+.service-card-1 p {
+    color: #ccd4df;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 10px 15px;
+}
+ /*featured-part*/
+.featured-card{
+    background-image: url("../image/img9.jpg");
+    background-size: cover;
+    position: relative;
+}
 
- .service-card-btn-1 {
-     margin: 0 0 0 50px;
-     width: 160px;
- }
+.featured-card i{
+    background-color: #192d4d;
+}
 
- .service-card-circle-1 {
-     height: 60px;
-     width: 60px;
-     border-radius: 50px;
-     background: #192d4d;
-     position: absolute;
-     left: 40px;
-     bottom: 110px;
-     display: flex;
-     justify-content: center;
-     align-items: center;
-     z-index: 1;
- }
+/*.nav-btn-1 {
+    position: absolute;
+    top: 20%;
+    margin: 0 0 0 50px;
+}*/
+
 
 
  /*PRICING*/
