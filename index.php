@@ -260,7 +260,7 @@ $hero_image = get_field('hero_background_image');
                         </ul>
 
                         <a href="#contact" class="nav-btn-1 pricing-btn mt-auto">
-                          Geet Quote
+                          Book Now
                           <i class="bi bi-arrow-up-right"></i>   
                         </a>
 
