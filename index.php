@@ -418,39 +418,41 @@ $hero_image = get_field('hero_background_image');
 <!--PROJECTS-->
 
 <section class="projects" id="projects">
+    <div class="container">
 
-    <div class="section-heading">
-        <p class="small-heading-text">OUR WORK</p>
-        <h2>Expert Roofing Projects<br>Completed in Dallas</h2>
-    </div>
-
-    <div class="project-grid">
-
-        <div class="project-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img2.avif" alt="img">
-            <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
-            <h3>Full Roof Replacement</h3>
+        <div class="section-heading">
+            <p class="small-heading-text">OUR WORK</p>
+            <h2>Expert Roofing Projects<br>Completed in Dallas</h2>
         </div>
 
-        <div class="project-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img3.avif" alt="img">
-            <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
-            <h3>Storm Damage Roof Repair</h3>
-        </div>
+        <div class="project-grid">
 
-        <div class="project-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img4.avif" alt="img">
-            <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
-            <h3>Brick Chimney Re-Roof</h3>
-        </div>
+            <div class="project-card">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img2.avif" alt="img">
+                <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
+                <h3>Full Roof Replacement</h3>
+            </div>
 
-        <div class="project-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img5.avif" alt="img">
-            <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
-            <h3>Shingle Roof Replacement</h3>
-        </div>
+            <div class="project-card">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img3.avif" alt="img">
+                <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
+                <h3>Storm Damage Roof Repair</h3>
+            </div>
 
-    </div>
+            <div class="project-card">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img4.avif" alt="img">
+                <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
+                <h3>Brick Chimney Re-Roof</h3>
+            </div>
+
+            <div class="project-card">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img5.avif" alt="img">
+                <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
+                <h3>Shingle Roof Replacement</h3>
+            </div>
+
+        </div>
+    </div>    
 
 </section>
 
