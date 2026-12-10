@@ -598,23 +598,14 @@
     width: 95%;
     margin: 70px;
     border-radius: 50px;
-
     padding: 55px;
-
-     background-image: url(https://roofing-london.co.uk/wp-content/uploads/2023/04/Roofing-repairs-experts.jpg);
-     background-size: cover;
-     background-position: center;
-     background-repeat: no-repeat;
-
-     color: white;
+    background-image: url(https://roofing-london.co.uk/wp-content/uploads/2023/04/Roofing-repairs-experts.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
 
 
- }
-
- .mini-cta div {
-     text-align: center;
-     display: inline-block;
-     align-items: center;
  }
 
  .mini-cta span {
@@ -744,8 +735,6 @@
  }
 
  .img {
-     width: 45px;
-     height: 45px;
      border-radius: 50%;
      object-fit: cover;
      cursor: pointer;

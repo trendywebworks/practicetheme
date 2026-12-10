@@ -399,7 +399,7 @@ $hero_image = get_field('hero_background_image');
 <!--CTA BANNER-->
 
 <section class="mini-cta">
-    <div class="container">
+    <div class="container text-center">
 
         <div>
             <p style="color: black;"><b>QUOTE REQUEST</b></p>
