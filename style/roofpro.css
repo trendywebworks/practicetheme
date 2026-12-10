@@ -566,7 +566,10 @@
     vertical-align: middle;
 }
 /* BUTTON */
+.pricing-btn {
+    max-width: 160px;
 
+}
 
 /* FEATURED CARD */
 
