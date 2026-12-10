@@ -213,107 +213,197 @@ $hero_image = get_field('hero_background_image');
 
 <!--PRICING-->
 
-<section class="pricing" id="pricing">
+<section class="section-pricing" id="pricing">
 
-    <div class="section-heading">
-        <span class="small-heading-text">PRICING</span>
-        <h2>Professional Roofing &<br>Transparent Pricing</h2>
-        <p></p>
-    </div>
+    <div class="container"></div>
 
-    <div class="pricing-grid">
+        <!-- Section Heading -->
+        <div class="section-heading text-center mb-5">
 
-    <div class="price-card">
+            <span class="small-heading-text">PRICING</span>
 
-            <div class="price-card-1">
-                <div class="pricig-cirle"><i class="bi bi-cone-striped"></i></div>
-                <h3>Leak Diagnosis</h3>
-                <p>credited toward your repair if you hire me.</p>
-            </div>
-            <hr>
-            
-            <div class="price-card-2">
-                <p>starting at:</p>
-                <h2><sup>$</sup>99<sub>/mo</sub></h2>
-                <p><i class="bi bi-check-lg"></i>Roof inspection</p>
-                <p><i class="bi bi-check-lg"></i>Basic maintenance</p>
-                <p><i class="bi bi-check-lg"></i>Minor repairs</p>
+            <h2>
+                Professional Roofing &<br>
+                Transparent Pricing
+            </h2>
 
-                <a href="#contact" class="nav-btn-1">
-                  Book Now
-                  <i class="bi bi-arrow-up-right"> </i>   
-                </a>
-            </div>
-            
         </div>
 
-    <div class="price-card">
-            <div class="price-card-1">
-                <div class="pricig-cirle"><i class="bi bi-cone-striped"></i></div>
-                <h3>Leak Diagnosis</h3>
-                <p>credited toward your repair if you hire me.</p>
+         <!-- Pricing Cards -->
+        <div class="row gx-5 gy-4 pricing-grid">
+
+            <!-- Card 1 -->
+            <div class="col-xl-3 col-md-6 px-4">
+
+                <article class="price-card h-100 d-flex flex-column">
+
+                    <div class="price-card-1">
+                        <i class="bi bi-cone-striped"></i>
+                        <h3>Leak Diagnosis</h3>
+                        <p>Credited toward your repair if you hire me.</p>
+                    </div>
+
+                    <hr>
+
+                    <div class="price-card-2 d-flex flex-column flex-grow-1">
+
+                        <p class="starting-text">Starting at:</p>
+                        <h2 class="price-amount"> <sup>$</sup>99<sub>/mo</sub> </h2>
+
+                        <ul class="pricing-features list-unstyled">
+
+                            <li> Roof inspection</li>
+
+                            <li>Basic maintenan</li>
+
+                            <li> Minor repairs</li>
+
+                        </ul>
+
+                        <a href="#contact" class="nav-btn-1 pricing-btn mt-auto">
+                          Geet Quote
+                          <i class="bi bi-arrow-up-right"></i>   
+                        </a>
+
+                    </div>
+
+                </article>
+
             </div>
-            <hr>
 
-            <div class="price-card-2">
-                <p>starting at:</p>
-                <h2><sup>$</sup>249<sub>/mo</sub></h2>
-                <p><i class="bi bi-check-lg"></i>Roof inspection</p>
-                <p><i class="bi bi-check-lg"></i>Basic maintenance</p>
-                <p><i class="bi bi-check-lg"></i>Minor repairs</p>
 
-                <a href="#contact" class="nav-btn-1">
-                  Book Now
-                  <i class="bi bi-arrow-up-right"> </i>   
-                </a>
+             <!-- Card 2 -->
+            <div class="col-xl-3 col-md-6 px-4">
+
+                <article class="price-card h-100 d-flex flex-column">
+
+                    <div class="price-card-1">
+                        <i class="bi bi-cone-striped"></i>
+                        <h3>Leak Diagnosis</h3>
+                        <p>Credited toward your repair if you hire me.</p>
+                    </div>
+
+                    <hr>
+
+                    <div class="price-card-2 d-flex flex-column flex-grow-1">
+
+                        <p class="starting-text">Starting at:</p>
+                        <h2 class="price-amount"> <sup>$</sup>249<sub>/mo</sub> </h2>
+
+                        <ul class="pricing-features list-unstyled">
+
+                            <li> Roof inspection</li>
+
+                            <li>Basic maintenan</li>
+
+                            <li> Minor repairs</li>
+
+                        </ul>
+
+                        <a href="#contact" class="pricing-btn mt-auto">
+                            <span>Book Now</span>
+
+                            <span class="pricing-btn-circle">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+                        </a>
+
+                    </div>
+
+                </article>
+
             </div>
-        </div>
-    <div class="price-card">
-            <div class="price-card-1">
-                <div class="pricig-cirle"><i class="bi bi-cone-striped"></i></div>
-                <h3>Leak Diagnosis</h3>
-                <p>credited toward your repair if you hire me.</p>
+
+
+             <!-- Card 3 -->
+            <div class="col-xl-3 col-md-6 px-4">
+
+                <article class="price-card h-100 d-flex flex-column">
+
+                    <div class="price-card-1">
+                        <i class="bi bi-cone-striped"></i>
+                        <h3>Leak Diagnosis</h3>
+                        <p>Credited toward your repair if you hire me.</p>
+                    </div>
+
+                    <hr>
+
+                    <div class="price-card-2 d-flex flex-column flex-grow-1">
+
+                        <p class="starting-text">Starting at:</p>
+                        <h2 class="price-amount"> <sup>$</sup>550<sub>/mo</sub> </h2>
+
+                        <ul class="pricing-features list-unstyled">
+
+                            <li> Roof inspection</li>
+
+                            <li>Basic maintenan</li>
+
+                            <li> Minor repairs</li>
+
+                        </ul>
+
+                        <a href="#contact" class="pricing-btn mt-auto">
+                            <span>Book Now</span>
+
+                            <span class="pricing-btn-circle">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+                        </a>
+
+                    </div>
+
+                </article>
+
             </div>
-            <hr>
 
-            <div class="price-card-2">
-                <p>starting at:</p>
-                <h2><sup>$</sup>550<sub>/mo</sub></h2>
-                <p><i class="bi bi-check-lg"></i>Roof inspection</p>
-                <p><i class="bi bi-check-lg"></i>Basic maintenance</p>
-                <p><i class="bi bi-check-lg"></i>Minor repairs</p>
+             <!-- Card 4 -->
+            <div class="col-xl-3 col-md-6 px-4">
 
-                <a href="#contact" class="nav-btn-1">
-                  Book Now
-                  <i class="bi bi-arrow-up-right"> </i>   
-                </a>
-            </div>
-        </div>
-    <div class="price-card">
-            <div class="price-card-1">
-                <div class="pricig-cirle"><i class="bi bi-cone-striped"></i></div>
-                <h3>Leak Diagnosis</h3>
-                <p>credited toward your repair if you hire me.</p>
-            </div>
-            <hr>
+                <article class="price-card h-100 d-flex flex-column">
 
-            <div class="price-card-2">
-                <p>starting at:</p>
-                <h2><sup>$</sup>189<sub>/mo</sub></h2>
-                <p><i class="bi bi-check-lg"></i>Roof inspection</p>
-                <p><i class="bi bi-check-lg"></i>Basic maintenance</p>
-                <p><i class="bi bi-check-lg"></i>Minor repairs</p>
+                    <div class="price-card-1">
+                        <i class="bi bi-cone-striped"></i>
+                        <h3>Leak Diagnosis</h3>
+                        <p>Credited toward your repair if you hire me.</p>
+                    </div>
 
-                <a href="#contact" class="nav-btn-1">
-                  Book Now
-                  <i class="bi bi-arrow-up-right"> </i>   
-                </a>
+                    <hr>
+
+                    <div class="price-card-2 d-flex flex-column flex-grow-1">
+
+                        <p class="starting-text">Starting at:</p>
+                        <h2 class="price-amount"> <sup>$</sup>189<sub>/mo</sub> </h2>
+
+                        <ul class="pricing-features list-unstyled">
+
+                            <li> Roof inspection</li>
+
+                            <li>Basic maintenan</li>
+
+                            <li> Minor repairs</li>
+
+                        </ul>
+
+                        <a href="#contact" class="pricing-btn mt-auto">
+                            <span>Book Now</span>
+
+                            <span class="pricing-btn-circle">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+                        </a>
+
+                    </div>
+
+                </article>
+
             </div>
         </div>
 
     </div>
 
 </section>
+
 
 
 <!--CTA BANNER-->
