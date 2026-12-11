@@ -464,10 +464,6 @@
     padding: 55px;
 }
 
-.section-heading span{
-    color: gold;
-}
-
 .section-heading h2{
     font-size: 50px;
     padding-top: 40px;
@@ -700,9 +696,7 @@
 
  .testimonial p:not(.section-small) {
      color: #ccd4df;
-     line-height: 1.6;
-     font-size: 13px;
-     padding-top: 10px;
+   
  }
 
  .testimonial p b {

@@ -440,13 +440,13 @@ $hero_image = get_field('hero_background_image');
             </div>
 
             <div class="project-card">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img4.avif" alt="img">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img3.avif" alt="img">
                 <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
                 <h3>Brick Chimney Re-Roof</h3>
             </div>
 
             <div class="project-card">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img5.avif" alt="img">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img2.avif" alt="img">
                 <div class="project-card-btn"> <button>Residential</button> <button>roof</button></div>
                 <h3>Shingle Roof Replacement</h3>
             </div>
@@ -466,8 +466,8 @@ $hero_image = get_field('hero_background_image');
         <div class="quote"><i class="bi bi-quote"></i></div>
         <div class="quote-right"><i class="bi bi-quote quote-reverse"></i></div>
 
-        <div class="content">
-            <p class="section-small">CUSTOMER REVIEWS</p>
+        <div class="content text-center">
+            <p class="small-heading-text section-small">CUSTOMER REVIEWS</p>
 
             <h2 class="section-h2">
                 Real Feedback From<br>
@@ -480,12 +480,11 @@ $hero_image = get_field('hero_background_image');
                 "Excellent service and very professional team.
                 They completed our roofing project perfectly "Excellent service and very professional team.
                 They completed our roofing project perfectly."
-                <br><br>
-                <b>mark reanolds</b>
-                <span>homeowner</span>
-            </p>
-        
+            </p>    
 
+                <b>mark reanolds</b> <br>
+                <span>homeowner</span>
+        
             <div class="people-circles">
                  images!
             </div>
