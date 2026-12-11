@@ -461,9 +461,11 @@ $hero_image = get_field('hero_background_image');
 <section class="testimonial">
     <div class="container text-center">
 
+         <!--quotes-->
         <div class="quote"><i class="bi bi-quote"></i></div>
+        <div class="quote-right"><i class="bi bi-quote quote-reverse"></i></div>
 
-        <div>
+        <div class="content">
             <p class="section-small">CUSTOMER REVIEWS</p>
 
             <h2 class="section-h2">
@@ -479,20 +481,14 @@ $hero_image = get_field('hero_background_image');
                 They completed our roofing project perfectly."
                 <br><br>
                 <b>mark reanolds</b>
-                <p style="padding: 0;">homeowner</p>
+                <span>homeowner</span>
             </p>
         
 
             <div class="people-circles">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+                 images!
             </div>
         </div>
-
-        <div class="quote-right"><i class="bi bi-quote quote-reverse"></i></div>
 
     </div>    
 </section>
