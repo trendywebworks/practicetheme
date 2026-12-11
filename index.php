@@ -452,6 +452,7 @@ $hero_image = get_field('hero_background_image');
             </div>
 
         </div>
+        
     </div>    
 
 </section>
@@ -459,151 +460,158 @@ $hero_image = get_field('hero_background_image');
 
 <!--TESTIMONIAL-->
 <section class="testimonial">
+    <div class="container text-center">
 
-    <div class="quote"><i class="bi bi-quote"></i></div>
+        <div class="quote"><i class="bi bi-quote"></i></div>
 
-    <div>
-        <p class="section-small">CUSTOMER REVIEWS</p>
+        <div>
+            <p class="section-small">CUSTOMER REVIEWS</p>
 
-        <h2 class="section-h2">
-            Real Feedback From<br>
-            Real Clients
-        </h2>
+            <h2 class="section-h2">
+                Real Feedback From<br>
+                Real Clients
+            </h2>
 
-        <div class="star-section"> <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <div class="star-section"> <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
 
-        <p>
-            "Excellent service and very professional team.
-            They completed our roofing project perfectly "Excellent service and very professional team.
-            They completed our roofing project perfectly."
-            <br><br>
-            <b>mark reanolds</b>
-            <p style="padding: 0;">homeowner</p>
-        </p>
-       
+            <p>
+                "Excellent service and very professional team.
+                They completed our roofing project perfectly "Excellent service and very professional team.
+                They completed our roofing project perfectly."
+                <br><br>
+                <b>mark reanolds</b>
+                <p style="padding: 0;">homeowner</p>
+            </p>
+        
 
-        <div class="people-circles">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
-            <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+            <div class="people-circles">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/img6.jpg" alt="img" class="img">
+            </div>
         </div>
-    </div>
 
-    <div class="quote-right"><i class="bi bi-quote quote-reverse"></i></div>
+        <div class="quote-right"><i class="bi bi-quote quote-reverse"></i></div>
 
+    </div>    
 </section>
 
 
 <!--FAQ-->
 
-<div class="FAQ">
+<section class="FAQ">
+    <div class="container text-center">
 
-    <div class="FAQ-span-h2-p">
-         <span>FAQ's</span>
-         <h2>Common Roofing <br> Questions & Answers</h2>
-         <p>Direct answers from en experienced, hands-on roofing professional.</p>
-    </div>
-    
-
-    <div class="accordion accordion-flush" id="accordionFlushExample">
-        <div class="accordion-item">
-           <h2 class="accordion-header">
-           <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-           <h4>do you handle the inspection and repairs yourself?</h4>
-           </button>
-           </h2>
-           <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-               <div class="accordion-body"> We combine years of experience with modern
-                  techniques to provide strong, safe and beautiful
-                  roofing solutions. We combine years of experience with modern 
-                  We combine years of experience with modern
-                  techniques to provide strong, safe and beautiful
-                  roofing solutions. We combine years of experience with modern.
-               </div>
-           </div>
+        <div class="FAQ-span-h2-p">
+            <span class="small-heading-text">FAQ's</span>
+            <h2>Common Roofing <br> Questions & Answers</h2>
+            <p>Direct answers from en experienced, hands-on roofing professional.</p>
         </div>
+        
 
-        <div class="accordion-item">
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item">
             <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-            <h4>how much does a roof repair typically cost?</h4>
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+            <h4>do you handle the inspection and repairs yourself?</h4>
             </button>
             </h2>
-            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-                <div class="accordion-body">
-                    Placeholder content for this accordion, which is intended to demonstrate 
-                    the <code>.accordion-flush</code> class. This is the second item’s accordion body. Let’s 
-                    imagine this being filled with some actual content.
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body"> We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful
+                    roofing solutions. We combine years of experience with modern 
+                    We combine years of experience with modern
+                    techniques to provide strong, safe and beautiful
+                    roofing solutions. We combine years of experience with modern.
                 </div>
-           </div>
-        </div>
+            </div>
+            </div>
 
-        <div class="accordion-item">
-            <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-            <h4> do you offer emergency or same-day service</h4>
-            </button>
-            </h2>
-            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-                <div class="accordion-body">
-                   Placeholder content for this accordion, 
-                   which is intended to demonstrate the <code>.accordion-flush</code> class.
-                   This is the third item’s accordion body. Nothing more exciting happening here in terms of content, 
-                   but just filling up the space to make it look, at least at first glance, a bit more representative of 
-                   how this would look in a real-world application.
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                <h4>how much does a roof repair typically cost?</h4>
+                </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Placeholder content for this accordion, which is intended to demonstrate 
+                        the <code>.accordion-flush</code> class. This is the second item’s accordion body. Let’s 
+                        imagine this being filled with some actual content.
+                    </div>
+            </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                <h4> do you offer emergency or same-day service</h4>
+                </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                    Placeholder content for this accordion, 
+                    which is intended to demonstrate the <code>.accordion-flush</code> class.
+                    This is the third item’s accordion body. Nothing more exciting happening here in terms of content, 
+                    but just filling up the space to make it look, at least at first glance, a bit more representative of 
+                    how this would look in a real-world application.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsefour" aria-expanded="false" aria-controls="flush-collapseTwo">
+                <h4>are you fully licensed and properly insured?</h4>
+                </button>
+                </h2>
+                <div id="flush-collapsefour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Placeholder content for this accordion,
+                        which is intended to demonstrate the <code>.accordion-flush</code> class. 
+                        This is the second item’s accordion body. Let’s imagine this being filled with some actual content.
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class="accordion-item">
-            <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsefour" aria-expanded="false" aria-controls="flush-collapseTwo">
-            <h4>are you fully licensed and properly insured?</h4>
-            </button>
-            </h2>
-            <div id="flush-collapsefour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-                <div class="accordion-body">
-                    Placeholder content for this accordion,
-                    which is intended to demonstrate the <code>.accordion-flush</code> class. 
-                    This is the second item’s accordion body. Let’s imagine this being filled with some actual content.
-                </div>
-            </div>
-        </div>
     </div>
 
-</div>
+</section>
 
 
 
 <!--FINAL CTA-->
 <section class="final-cta">
+    <div class="container ">
 
-    <div>
-        <span>BOOK NOW</span>
+        <div>
+            <span class="small-heading-text">BOOK NOW</span>
 
-        <h2>Start Your<br>Roofing.</h2>
+            <h2>Start Your<br>Roofing.</h2>
 
-        <p>
-            Protect your home with professional roofing services.
-        </p>
+            <p>
+                Protect your home with professional roofing services.
+            </p>
 
-        <div class="final-cta-btns">
+            <div class="final-cta-btns">
 
-            <a href="#contact" class="nav-btn-1">
-                 Book Now
-                 <i class="bi bi-arrow-up-right"> </i>   
-            </a>
-            <a href="#contact" class="nav-btn-1">
-                 Book Now
-                 <i class="bi bi-arrow-up-right"> </i>   
-            </a>
-        
+                <a href="#contact" class="nav-btn-1">
+                    Book Now
+                    <i class="bi bi-arrow-up-right"> </i>   
+                </a>
+                <a href="#contact" class="nav-btn-1">
+                    Book Now
+                    <i class="bi bi-arrow-up-right"> </i>   
+                </a>
+            
+            </div>
+
         </div>
 
-    </div>
-
+    </div>   
 </section>
 
 <?php get_footer(); ?>
