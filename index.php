@@ -460,13 +460,13 @@ $hero_image = get_field('hero_background_image');
 
 <!--TESTIMONIAL-->
 <section class="testimonial">
-    <div class="container text-center">
+    <div class="container d-flex flex-column justify-content-center align-items-center">
 
          <!--quotes-->
         <div class="quote"><i class="bi bi-quote"></i></div>
         <div class="quote-right"><i class="bi bi-quote quote-reverse"></i></div>
 
-        <div class="content text-center">
+        <div class="content">
             <p class="small-heading-text section-small">CUSTOMER REVIEWS</p>
 
             <h2 class="section-h2">
