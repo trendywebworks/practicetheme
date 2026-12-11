@@ -459,7 +459,7 @@ $hero_image = get_field('hero_background_image');
 
 <!--TESTIMONIAL-->
 <section class="testimonial">
-    <div class="container d-flex justify-content-center align-items-center">
+    <div class="container text-center">
 
          <!--quotes-->
         <div class="quote"><i class="bi bi-quote"></i></div>
