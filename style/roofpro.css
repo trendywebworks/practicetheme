@@ -663,41 +663,39 @@
  }
 
  .project-card h3 {
-     font-size: 20px;
-     margin: 10px 5px;
+    font-size: 20px;
+    margin: 10px 5px;
  }
 
 
  /* TESTIMONIAL */
 
  .testimonial {
-     width: 90%;
-     height: 500px;
-     border-radius: 50px;
-     background: #192d4d;
-     color: white;
-     min-height: 300px;
-     display: flex;
-     position: relative;
-     align-items: center;
-     justify-content: center;
-
-     padding: 50px 70px;
+    width: 95%;
+    margin: 70px;
+    border-radius: 50px;
+    padding: 55px;
+    background: #192d4d;
+    color: white;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
  }
 
  .testimonial>div:nth-child(2) {
-     text-align: center;
-     max-width: 500px;
+    text-align: center;
+    max-width: 500px;
  }
 
  .testimonial h2 {
-     font-size: 40px;
-     margin-bottom: 20px;
+    font-size: 40px;
+    margin-bottom: 20px;
  }
 
  .bi-star-fill {
-     color: #f6a800;
-     padding: 3px;
+    color: #f6a800;
+    padding: 3px;
  }
 
  .testimonial p:not(.section-small) {
@@ -719,13 +717,15 @@
  }
 
  .people-circles {
+     width: 500px;
+     border: 1px solid white;
      display: flex;
      justify-content: center;
      gap: 10px;
      align-items: center;
  }
 
- .circle {
+ /*.people-circles img {
      width: 45px;
      height: 45px;
      border-radius: 50px;
@@ -743,8 +743,9 @@
 
  .img:hover {
      box-shadow: 0 0 0 2px #f6a800;
- }
-
+ }*/
+ 
+ /*qoutes*/
  .quote {
      position: absolute;
      left: 30px;
@@ -769,15 +770,14 @@
      color: #f6a800;
  }
 
- /*FAQ*/
+/*FAQ*/
 
  .FAQ {
-     width: 90%;
-     margin: 20px;
-     border-radius: 50px;
-     padding: 45px;
-     background-color: #edf3f9;
-     ;
+    width: 95%;
+    margin: 70px;
+    border-radius: 50px;
+    padding: 55px;
+    background-color: #edf3f9;
  }
 
  .FAQ-span-h2-p {
@@ -845,15 +845,15 @@
  /*FINAL CTA*/
 
  .final-cta {
-     height: 450px;
-     margin: 30px;
      width: 90%;
+     margin: 20px;
      border-radius: 50px;
+     padding: 45px; 
      background: #f8efe1;
      display: flex;
      align-items: center;
      justify-content: space-between;
-     padding: 40px 60px;
+    
  }
 
  .final-cta h2 {
@@ -892,12 +892,13 @@
  /*FOOTER*/
 
  footer {
-     width: 90%;
+    width: 90%;
+     margin: 20px;
      border-radius: 50px;
+     padding: 45px;
      background: #192d4d;
      color: white;
-     min-height: 200px;
-     padding: 40px 7%;
+     
  }
 
  .contact-1 {
