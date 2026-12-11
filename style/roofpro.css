@@ -694,8 +694,8 @@
     padding: 3px;
  }
 
- .testimonial p:not(.section-small) {
-     color: #ccd4df;
+ .section-small {
+     color: white;
    
  }
 
