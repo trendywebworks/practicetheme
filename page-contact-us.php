@@ -17,7 +17,7 @@
 
                         <h2>Get In Touch With Us</h2>
 
-                        <p class="contact-para">
+                        <p class="grey-para">
                             Have a roofing project in mind?
                             Contact our team. We're here to help.
                         </p>
