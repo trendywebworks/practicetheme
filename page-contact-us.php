@@ -10,14 +10,14 @@
             <div class="row">
 
                 <!-- LEFT SIDE: CONTACT INFORMATION -->
-                <div class="col-lg-4">
+                <div class="col-lg-4  d-flex align-items-center justify-content-center">
                     <div class="contact-info">
 
                         <p>CONTACT US</p>
 
                         <h2>Get In Touch With Us</h2>
 
-                        <p>
+                        <p class="contact-para">
                             Have a roofing project in mind?
                             Contact our team. We're here to help.
                         </p>
@@ -30,8 +30,6 @@
                 <!-- RIGHT SIDE: WPForms -->
                 <div class="col-lg-7">
                     <div class="contact-form">
-
-                        <h2>Send Us a Message</h2>
 
                         <?php echo do_shortcode('[wpforms id="282" title="false"]'); ?>
 
