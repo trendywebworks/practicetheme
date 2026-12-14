@@ -19,10 +19,6 @@
                                 the_post();
                         ?>
 
-                            <p class="section-subtitle">
-                                CONTACT US
-                            </p>
-
                             <h1>
                                 <?php the_title(); ?>
                             </h1>
