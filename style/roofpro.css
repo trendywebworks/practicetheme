@@ -1017,3 +1017,23 @@
      font-size: 10px;
      color: rgb(236, 250, 251);
  }
+
+/* CONTACT-US-PAGE */
+
+.contact-section{
+    width: 95%;
+    margin: 70px;
+    border-radius: 50px;
+    padding: 55px;
+    background-color: #edf3f9;
+}
+
+.contact-info h2{
+    font-size: 45px;
+    color: black;
+}
+
+.contact-info p{
+    color: #f6a800;
+    font-weight: 600;
+}
