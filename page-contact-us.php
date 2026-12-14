@@ -10,7 +10,7 @@
             <div class="row">
 
                 <!-- LEFT SIDE: CONTACT INFORMATION -->
-                <div class="col-lg-6">
+                <div class="col-lg-4">
                     <div class="contact-info">
 
                         <p>CONTACT US</p>
@@ -25,8 +25,10 @@
                     </div>
                 </div>
 
+                <div class="col-lg-1"> </div>
+
                 <!-- RIGHT SIDE: WPForms -->
-                <div class="col-lg-6">
+                <div class="col-lg-7">
                     <div class="contact-form">
 
                         <h2>Send Us a Message</h2>
