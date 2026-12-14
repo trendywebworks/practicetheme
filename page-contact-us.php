@@ -13,14 +13,28 @@
                 <div class="col-lg-4  d-flex align-items-center justify-content-center">
                     <div class="contact-info">
 
-                        <p>CONTACT US</p>
+                        <?php
+                        if ( have_posts() ) :
+                            while ( have_posts() ) :
+                                the_post();
+                        ?>
 
-                        <h2>Get In Touch With Us</h2>
+                            <p class="section-subtitle">
+                                CONTACT US
+                            </p>
 
-                        <p class="grey-para">
-                            Have a roofing project in mind?
-                            Contact our team. We're here to help.
-                        </p>
+                            <h1>
+                                <?php the_title(); ?>
+                            </h1>
+
+                            <div class="contact-description">
+                                <?php the_content(); ?>
+                            </div>
+
+                        <?php
+                            endwhile;
+                        endif;
+                        ?>
 
                     </div>
                 </div>
