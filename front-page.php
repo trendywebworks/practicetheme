@@ -9,9 +9,11 @@ $hero_image = get_field('hero_background_image');
     <div class="container">
         <div class="row align-items-center">
             <div class="col-6">
-
+                
+                <!-- hero heading-->
                 <h1><?php echo esc_html(get_field('hero_heading')); ?></h1>
-                <p>fast leadk fixes, small repairs, and hones re-roofs. you'll deal with me personally, form inspection to the final swip.</p>
+
+                <p><?php echo esc_html(get_field('hero_description')); ?><p>
                 
                 <div class="hero-buttons">
                     <a href="#contact" class="nav-btn-1">
