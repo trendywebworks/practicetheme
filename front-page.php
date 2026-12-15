@@ -17,12 +17,12 @@ $hero_image = get_field('hero_background_image');
                 
                 <div class="hero-buttons">
                     <a href="#contact" class="nav-btn-1">
-                        Geet Quote
+                        <?php echo esc_html(get_field('hero_button_1')); ?>
                         <i class="bi bi-arrow-up-right"></i>   
                     </a>
 
                     <a href="#contact" class="nav-btn-1 white-btn">
-                        Call Me Now
+                        <?php echo esc_html(get_field('hero_button_2')); ?>
                         <i class="bi bi-arrow-up-right"></i>
                     </a>
                 </div>
