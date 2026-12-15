@@ -16,12 +16,12 @@ $hero_image = get_field('hero_background_image');
                 <p><?php echo esc_html(get_field('hero_description')); ?><p>
                 
                 <div class="hero-buttons">
-                    <a href="#contact" class="nav-btn-1">
+                    <a href="<?php echo esc_url(get_field('hero_button_1_url')); ?>" id="contact" class="nav-btn-1">
                         <?php echo esc_html(get_field('hero_button_1')); ?>
                         <i class="bi bi-arrow-up-right"></i>   
                     </a>
 
-                    <a href="#contact" class="nav-btn-1 white-btn">
+                    <a href="<?php echo esc_url(get_field('hero_button_2_url')); ?>" class="nav-btn-1 white-btn">
                         <?php echo esc_html(get_field('hero_button_2')); ?>
                         <i class="bi bi-arrow-up-right"></i>
                     </a>
