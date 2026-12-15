@@ -19,9 +19,9 @@
                                 the_post();
                         ?>
 
-                            <h1>
+                            <h2>
                                 <?php the_title(); ?>
-                            </h1>
+                            </h2>
 
                             <div class="contact-description">
                                 <?php the_content(); ?>
