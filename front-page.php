@@ -5,17 +5,11 @@
 $hero_image = get_field('hero_background_image');
 ?>
 
-<style>
-
-    
-</style>
-
-
 <section class="section-hero" style="background-image: url('<?php echo esc_url($hero_image); ?>'); background-size:cover;">
     <div class="container">
         <div class="row align-items-center">
             <div class="col-6">
-                <h1>Roofing Solutions for Every Home.</h1>
+                <h1><?php echo esc_html(get_field('hero_heading')); ?></h1>
                 <p>fast leadk fixes, small repairs, and hones re-roofs. you'll deal with me personally, form inspection to the final swip.</p>
                 
                 <div class="hero-buttons">
