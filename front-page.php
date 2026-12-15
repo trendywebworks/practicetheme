@@ -10,11 +10,6 @@ $hero_image = get_field('hero_background_image');
         <div class="row align-items-center">
             <div class="col-6">
 
-                <?php
-                $hero_heading = get_field('hero_heading');
-                var_dump($hero_heading);
-                ?>
-
                 <h1><?php echo esc_html(get_field('hero_heading')); ?></h1>
                 <p>fast leadk fixes, small repairs, and hones re-roofs. you'll deal with me personally, form inspection to the final swip.</p>
                 
