@@ -17,10 +17,11 @@
 <nav>
 
     <div class="logo">
-      <a href="<?php echo esc_url(home_url('/')); ?>">
-        Roof<span>Pro</span>
-      </a>
+        <a href="<?php echo esc_url(home_url('/')); ?>">
+            <img src="<?php echo esc_url(get_theme_file_uri('/image/Genter Logo with Gradient G.png')); ?>" alt="Salon Logo">
+        </a>
     </div>
+    
 
     <?php
       wp_nav_menu(array(
@@ -30,19 +31,8 @@
       ));
     ?>
 
-   <div class="nav-button">
-
-        <a href="#contact" class="nav-btn-1">
-            Book inspection
-            <i class="bi bi-arrow-up-right"> </i>   
-        </a>
-
-        <a href="#contact" class="nav-btn-1 blue-btn">
-            <i class="bi bi-telephone-plus"></i>
-            1234567890
-        </a>
-
-
+    <div class="nav-button">
+      <a href="#">REQUEST AN APPOINTMENT</a>
     </div>
-
+    
 </nav>
