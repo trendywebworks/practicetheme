@@ -18,7 +18,7 @@
 
     <div class="logo">
         <a href="<?php echo esc_url(home_url('/')); ?>">
-            <img src="<?php echo esc_url(get_theme_file_uri('/image/Genter Logo with Gradient G.png')); ?>" alt="Salon Logo">
+            <img src="<?php echo esc_url(get_theme_file_uri('/images/Screenshot 2026-12-16 172259.png')); ?>" alt="Salon Logo">
         </a>
     </div>
     
@@ -34,5 +34,5 @@
     <div class="nav-button">
       <a href="#">REQUEST AN APPOINTMENT</a>
     </div>
-    
+
 </nav>
