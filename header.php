@@ -36,7 +36,7 @@
     </div>
 
     <button class="menu-toggle" type="button" aria-label="Toggle navigation">
-     <i class="bi bi-list"></i>
+    <i class="bi bi-list"></i>
     </button>
 
 </nav>
