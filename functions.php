@@ -20,22 +20,25 @@ function roofpro_files() {
         time()
     );
 
-    /* common style */
+      // Common CSS - Header and Footer
     wp_enqueue_style(
         'common-style',
         get_theme_file_uri('/style/common.css'),
-        array('salon-style'),
+        array('bootstrap'),
         time()
     );
 
-    /* salon style */
-    wp_enqueue_style(
-        'common-style',
-        get_theme_file_uri('/style/salon.css'),
-        array('salon-style'),
-        time()
-    );
+    // Facial Page CSS
+    if (is_page_template('page-facial.php')) {
+        wp_enqueue_style(
+            'salon-style',
+            get_theme_file_uri('/style/salon.css'),
+            array('common-style'),
+            time()
+        );
+    }
 
+     // Bootstrap JS
     wp_enqueue_script(
         'bootstrap-js',
         'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js',
@@ -44,6 +47,7 @@ function roofpro_files() {
         true
     );
 
+    // Salon Menu JS
     wp_enqueue_script(
         'salon-menu',
         get_theme_file_uri('/js/salon-menu.js'),
