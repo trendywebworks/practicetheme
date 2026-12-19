@@ -11,13 +11,6 @@ function roofpro_files() {
         'bootstrap-icons',
         'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css'
     );
-
-    wp_enqueue_style(
-        'custom-style',
-        get_stylesheet_directory_uri() . '/style/roofpro.css',
-        array(),
-        time()
-    );
     
    /* Salon style */
     wp_enqueue_style(
