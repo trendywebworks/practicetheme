@@ -6,8 +6,8 @@
 }
 
 .hero-container {
-    margin: 150px;
-    padding: 100px;
+    margin: 0 auto;
+    padding: 100px 15px;
 }
 
 .hero-container h1{
@@ -24,13 +24,15 @@
 
 /*LOCATION-SECTION*/
 .location-section {
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    position: relative;
+    width: 90%;
+    margin: -40px auto 0;
+    transform: none;
+    left: auto;
     padding: 45px 25px;
     background: linear-gradient(90deg, #e000ff, #8b00ff);
     color: white;
-    border-radius: 75px 0 ;
+    border-radius: 75px 0;
 }
 
 .info-box .row {
