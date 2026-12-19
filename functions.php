@@ -1,25 +1,21 @@
 <?php
 
+
 function roofpro_files() {
+
+    // Bootstrap CSS
     wp_enqueue_style(
         'bootstrap',
         'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css'
     );
 
+    // Bootstrap Icons
     wp_enqueue_style(
         'bootstrap-icons',
         'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css'
     );
-    
-   /* Salon style */
-    wp_enqueue_style(
-        'salon-style',
-        get_stylesheet_directory_uri() . '/style/common.css',
-        array('bootstrap', 'custom-style'),
-        time()
-    );
 
-      // Common CSS - Header and Footer
+    // Common CSS
     wp_enqueue_style(
         'common-style',
         get_theme_file_uri('/style/common.css'),
@@ -27,17 +23,27 @@ function roofpro_files() {
         time()
     );
 
+    // Home Page CSS
+    if (is_front_page()) {
+        wp_enqueue_style(
+            'home-style',
+            get_theme_file_uri('/style/home.css'),
+            array('common-style'),
+            time()
+        );
+    }
+
     // Facial Page CSS
     if (is_page_template('page-facial.php')) {
         wp_enqueue_style(
-            'salon-style',
+            'facial-style',
             get_theme_file_uri('/style/salon.css'),
             array('common-style'),
             time()
         );
     }
 
-     // Bootstrap JS
+    // Bootstrap JS
     wp_enqueue_script(
         'bootstrap-js',
         'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js',
@@ -54,19 +60,10 @@ function roofpro_files() {
         time(),
         true
     );
-
-    // Home Page CSS
-    if (is_front_page()) {
-    wp_enqueue_style(
-        'home-style',
-        get_theme_file_uri('/style/home.css'),
-        array('common-style'),
-        time()
-    );
-    }
 }
 
 add_action('wp_enqueue_scripts', 'roofpro_files');
+
 
 
 function roofpro_theme_setup() {
