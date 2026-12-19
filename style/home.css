@@ -212,7 +212,7 @@
 
 /* === BEAUTY ABOUT SECTION === */
 .beauty-container {
-    margin: 30px 150px;
+   /* margin: 30px 150px; */
     padding: 100px;
 }
 
@@ -220,6 +220,7 @@
     background-color: #151515;
     padding: 100px 0;
     color: #fff;
+    width: 100%;
 }
 
 .beauty-about .row {
