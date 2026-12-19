@@ -15,7 +15,7 @@ function roofpro_files() {
    /* Salon style */
     wp_enqueue_style(
         'salon-style',
-        get_stylesheet_directory_uri() . '/style/salon.css',
+        get_stylesheet_directory_uri() . '/style/common.css',
         array('bootstrap', 'custom-style'),
         time()
     );
@@ -24,6 +24,14 @@ function roofpro_files() {
     wp_enqueue_style(
         'common-style',
         get_theme_file_uri('/style/common.css'),
+        array('salon-style'),
+        time()
+    );
+
+    /* salon style */
+    wp_enqueue_style(
+        'common-style',
+        get_theme_file_uri('/style/salon.css'),
         array('salon-style'),
         time()
     );
