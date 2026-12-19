@@ -55,6 +55,15 @@ function roofpro_files() {
         time(),
         true
     );
+
+    // Home Page CSS
+    if (is_front_page()) {
+    wp_enqueue_style(
+        'home-style',
+        get_theme_file_uri('/style/home.css'),
+        array('common-style'),
+        time()
+    );
 }
 
 add_action('wp_enqueue_scripts', 'roofpro_files');
