@@ -60,6 +60,29 @@ nav {
     cursor: pointer;
 }
 
+@media (max-width: 768px) {
+
+    nav {
+        position: relative;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        z-index: 1000;
+        padding: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+}
+
 /* MOBILE RESPONSIVE */
 @media (max-width: 768px) {
 
