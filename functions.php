@@ -1,4 +1,3 @@
-
 <?php
 
 function roofpro_files() {
@@ -64,6 +63,7 @@ function roofpro_files() {
         array('common-style'),
         time()
     );
+    }
 }
 
 add_action('wp_enqueue_scripts', 'roofpro_files');
