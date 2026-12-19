@@ -18,7 +18,7 @@
 
     <div class="logo">
         <a href="<?php echo esc_url(home_url('/')); ?>">
-            <img src="<?php echo esc_url(get_theme_file_uri('/images/Screenshot 2026-12-16 172259.png')); ?>" alt="Salon Logo">
+            <img src="<?php echo esc_url(get_theme_file_uri('/image/Screenshot 2026-12-16 172259.png')); ?>" alt="Salon Logo">
         </a>
     </div>
     
