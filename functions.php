@@ -42,6 +42,14 @@ function roofpro_files() {
         null,
         true
     );
+
+    wp_enqueue_script(
+        'salon-menu',
+        get_theme_file_uri('/js/salon-menu.js'),
+        array(),
+        time(),
+        true
+    );
 }
 
 add_action('wp_enqueue_scripts', 'roofpro_files');

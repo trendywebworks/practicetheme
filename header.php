@@ -35,4 +35,8 @@
       <a href="#">REQUEST AN APPOINTMENT</a>
     </div>
 
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation">
+     <i class="bi bi-list"></i>
+    </button>
+
 </nav>
