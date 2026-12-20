@@ -417,8 +417,6 @@
 
                 <img src="<?php echo get_theme_file_uri('image/skin-care-img.webp'); ?>" alt="skin care">
 
-                <img src="images/skin-care-img.webp">
-
                 <!-- FACIAL MODAL -->
                 <div class="modal fade" id="facialModal" tabindex="-1">
 
@@ -468,11 +466,11 @@
 
                                         </div>
 
-                                        <a href="facial.html"
-                                        class="btn btn-primary"
-                                        target="_blank" rel="noopener">
+                                        <a href="<?php echo site_url('/facial/'); ?>" class="btn btn-primary"
+                                            target="_blank" rel="noopener">
                                             Explore Facials
                                         </a>
+
                                     </div>
 
                                 </div>
