@@ -1,3 +1,9 @@
+<?php
+/*
+Template Name: Facial Page
+*/
+?>
+
 <!-- FACIAL HERO SECTION -->
 <section class="facial-hero">
     <div class="container">
