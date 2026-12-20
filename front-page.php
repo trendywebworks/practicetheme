@@ -389,11 +389,10 @@
 
                 <div class="beauty-box-content">
 
-                    <a href="<?php echo site_url('/facial/'); ?>" class="types">
+                    <a href="<?php echo site_url('/facial/'); ?>" class="types" target="_blank"
+                      rel="noopener">
                         FACIALS
                     </a>
-
-                    <a href="facial.html" class="types"  target="_blank" rel="noopener">FACIALS</a>
 
                     <h3>
                         DEEP CLEANSE AND THE
@@ -402,7 +401,8 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="<?php echo site_url('/facial/'); ?>" class="view-text">
+                    <a href="<?php echo site_url('/facial/'); ?>" class="view-text" target="_blank"
+                      rel="noopener">
                         VIEW
                     </a>
                 </div>
