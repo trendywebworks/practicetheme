@@ -92,7 +92,7 @@
                     <div class="service-category active">
 
                         <div class="service-circle">
-                            <img src="<?php echo get_theme_file_uri('images/makeup-img.jfif'); ?>" alt="Salon Image">
+                            <img src="<?php echo get_theme_file_uri('image/makeup-img.jfif'); ?>" alt="Salon Image">
                             <!--<img src="images/makeup-img.jfif">-->
                         </div>
 
@@ -109,7 +109,7 @@
                     <div class="service-category">
 
                         <div class="service-circle">
-                            <img src="images/skin-care-img.webp">
+                            <img src="<?php echo get_theme_file_uri('image/skin-care-img.webp'); ?>" alt="Salon Image">
                         </div>
 
                         <h6>SKINCARE</h6>
@@ -125,7 +125,7 @@
                     <div class="service-category">
 
                         <div class="service-circle">
-                            <img src="images/hair-img.avif">
+                            <img src="<?php echo get_theme_file_uri('image/hair-img.avif'); ?>" alt="Salon Image">
                         </div>
 
                         <h6>HAIR</h6>
@@ -141,7 +141,7 @@
                     <div class="service-category">
 
                         <div class="service-circle">
-                            <img src="images/nail-img.jfif">
+                            <img src="<?php echo get_theme_file_uri('image/nail-img.jfif'); ?>" alt="Salon Image">
                         </div>
 
                         <h6>NAIL</h6>
@@ -157,7 +157,7 @@
                     <div class="service-category">
 
                         <div class="service-circle">
-                            <img src="images/wax-img.jfif">
+                            <img src="<?php echo get_theme_file_uri('image/wax-img.jfif'); ?>" alt="Salon Image">
                         </div>
 
                         <h6>WAXING</h6>
@@ -292,7 +292,7 @@
 
                         <div class="image-border"></div>
 
-                        <img src="images/modal-img.avif" alt="Beauty and Makeup">
+                        <img src="<?php echo get_theme_file_uri('image/modal-img.avif'); ?>" alt="Beauty and Makeup">
 
                     </div>
 
@@ -409,6 +409,8 @@
                 data-bs-toggle="modal"
                 data-bs-target="#facialModal">
 
+                <img src="<?php echo get_theme_file_uri('image/skin-care-img.webp'); ?>" alt="skin care">
+
                 <img src="images/skin-care-img.webp">
 
                 <!-- FACIAL MODAL -->
@@ -432,9 +434,11 @@
                                 <div class="row align-items-center g-4">
 
                                     <div class="col-md-6">
-                                        <img src="images/skin-care-img.webp"
+
+                                       <img src="<?php echo get_theme_file_uri('image/skin-care-img.webp'); ?>" class="img-fluid rounded" alt="skin care">
+                                       <!-- <img src="images/skin-care-img.webp"
                                             class="img-fluid rounded"
-                                            alt="Facial treatment">
+                                            alt="Facial treatment"> -->
                                     </div>
 
                                     <div class="col-md-6">
@@ -500,7 +504,7 @@
                 data-bs-toggle="modal"
                 data-bs-target="#nailsModal">
 
-                <img src="images/nail-img.jfif">
+                <img src="<?php echo get_theme_file_uri('image/nail-img.jfif'); ?>" alt="nail care">
 
                 <!-- FACIAL MODAL -->
                 <div class="modal fade" id="nailsModal" tabindex="-1">
@@ -523,9 +527,13 @@
                                 <div class="row align-items-center g-4">
 
                                     <div class="col-md-6">
-                                        <img src="images/nail-img.jfif"
+
+                                        <img src="<?php echo get_theme_file_uri('image/nail-img.jfif'); ?>" class="img-fluid rounded" alt="nail care">
+                                        
+                                        <!--<img src="images/nail-img.jfif"
                                             class="img-fluid rounded"
-                                            alt="Facial treatment">
+                                            alt="Facial treatment">-->
+
                                     </div>
 
                                     <div class="col-md-6">
@@ -575,7 +583,7 @@
                 data-bs-toggle="modal"
                 data-bs-target="#makeupModal">
 
-                <img src="images/makeup-img.jfif">
+                <img src="<?php echo get_theme_file_uri('image/makeup-img.jfif'); ?>" alt="makeup care">
 
                   <!-- FACIAL MODAL -->
                 <div class="modal fade" id="makeupModal" tabindex="-1">
@@ -598,9 +606,13 @@
                                 <div class="row align-items-center g-4">
 
                                     <div class="col-md-6">
-                                        <img src="images/makeup-img.jfif"
+
+                                       <img src="<?php echo get_theme_file_uri('image/makeup-img.jfif'); ?>" class="img-fluid rounded" alt="makeup care">
+                                         
+                                       <!--<img src="images/makeup-img.jfif"
                                             class="img-fluid rounded"
-                                            alt="Facial treatment">
+                                            alt="Facial treatment">-->
+
                                     </div>
 
                                     <div class="col-md-6">
@@ -669,7 +681,7 @@
                 data-bs-toggle="modal"
                 data-bs-target="#hairModal">
 
-                <img src="images/hair-img.avif">
+                <img src="<?php echo get_theme_file_uri('image/hair-img.avif'); ?>" alt="hair care">
 
                   <!-- FACIAL MODAL -->
                 <div class="modal fade" id="hairModal" tabindex="-1">
@@ -692,9 +704,12 @@
                                 <div class="row align-items-center g-4">
 
                                     <div class="col-md-6">
-                                        <img src="images/hair-img.avif"
+                                        <img src="<?php echo get_theme_file_uri('image/hair-img.avif'); ?>" class="img-fluid rounded" alt="hair care">
+                                        
+                                        <!--<img src="images/hair-img.avif"
                                             class="img-fluid rounded"
-                                            alt="Facial treatment">
+                                            alt="Facial treatment">-->
+
                                     </div>
 
                                     <div class="col-md-6">
@@ -796,8 +811,9 @@
 
                         <!-- CUSTOMER IMAGE -->
                         <div class="review-image">
-                            <img src="images/costomer-1.avif"
-                                 alt="Customer">
+
+                            <img src="<?php echo get_theme_file_uri('image/costomer-1.avif'); ?>" alt="Customer">
+
                         </div>
 
 
@@ -855,8 +871,9 @@
                     <div class="review-content text-center">
 
                         <div class="review-image">
-                            <img src="images/costomer-2.jfif"
-                                 alt="Customer">
+
+                        <img src="<?php echo get_theme_file_uri('image/costomer-2.jfif'); ?>" alt="Customer">
+                        
                         </div>
 
                         <div class="review-name">
@@ -897,8 +914,9 @@
                     <div class="review-content text-center">
 
                         <div class="review-image">
-                            <img src="images/costomer-3.jfif"
-                                 alt="Customer">
+
+                            <img src="<?php echo get_theme_file_uri('image/costomer-3.jfif'); ?>" alt="Customer">
+                            
                         </div>
 
                         <div class="review-name">
