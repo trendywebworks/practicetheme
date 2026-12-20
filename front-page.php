@@ -25,6 +25,7 @@
                                     <p>Mon – Sat  8:00 AM – 9:00 PM</p>
                                     <p>Sun  1:00 PM – 6:00 PM</p>
                                 </div>
+
                             </div>
                         </div>
 
@@ -388,6 +389,10 @@
 
                 <div class="beauty-box-content">
 
+                    <a href="<?php echo site_url('/facial/'); ?>" class="types">
+                        FACIALS
+                    </a>
+
                     <a href="facial.html" class="types"  target="_blank" rel="noopener">FACIALS</a>
 
                     <h3>
@@ -397,8 +402,9 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="facial.html" class="view-text" target="_blank" rel="noopener">VIEW</a>
-
+                    <a href="<?php echo site_url('/facial/'); ?>" class="view-text">
+                        VIEW
+                    </a>
                 </div>
 
             </div>
