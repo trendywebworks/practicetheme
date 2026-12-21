@@ -2,6 +2,9 @@
 /*
 Template Name: Nail Page
 */
+
+get_header();
+
 ?>
 
 <!-- NAILS HERO SECTION -->
@@ -121,3 +124,5 @@ Template Name: Nail Page
         <a href="#" class="btn btn-primary">Book Your Appointment</a>
     </div>
 </section>
+
+<?php get_footer(); ?>
