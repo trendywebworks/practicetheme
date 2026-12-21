@@ -15,7 +15,7 @@ function roofpro_files() {
         'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css'
     );
 
- /*   // Common CSS
+    // Common CSS
     wp_enqueue_style(
         'common-style',
         get_theme_file_uri('/style/common.css'),
@@ -41,7 +41,7 @@ function roofpro_files() {
             array('common-style'),
             time()
         );
-    } */
+    }
 
     // Bootstrap JS
     wp_enqueue_script(
@@ -75,4 +75,4 @@ function roofpro_theme_setup() {
     ));
 }
 
-add_action('after_setup_theme', 'roofpro_theme_setup');
+add_action('after_setup_theme', 'roofpro_theme_setup'); 
