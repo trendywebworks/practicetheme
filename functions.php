@@ -34,7 +34,7 @@ function roofpro_files() {
     }
 
     // Salon Page CSS
-    if (is_page_template('facial.php')) {
+    if (is_page(('facial', 'nail', 'makeup'))) {
         wp_enqueue_style(
             'facial-style',
             get_theme_file_uri('/style/salon.css'),

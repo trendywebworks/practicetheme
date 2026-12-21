@@ -488,7 +488,10 @@
             <div href="facials.html" target="_blank" rel="noopener" class="beauty-box">
                 <div class="beauty-box-content">
 
-                    <a href="nails.html" class="types"  target="_blank" rel="noopener">NAILS</a>
+                    <a href="<?php echo site_url('/nail/'); ?>" class="types" target="_blank"
+                      rel="noopener">
+                        NAILS
+                    </a>
 
                     <h3>
                         CULT BEAUTY BRANDS
@@ -497,7 +500,10 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="nails.html" target="_blank" rel="noopener" class="view-text">VIEW</a>
+                    <a href="<?php echo site_url('/nail/'); ?>" class="view-text" target="_blank"
+                      rel="noopener">
+                        VIEW
+                    </a>
 
                 </div>
             </div>
@@ -564,11 +570,11 @@
 
                                         </div>
 
-                                        <a href="nails.html"
-                                        class="btn btn-primary"
-                                        target="_blank" rel="noopener">
+                                        <a href="<?php echo site_url('/nail/'); ?>" class="btn btn-primary" target="_blank"
+                                            rel="noopener">
                                             Explore nails
                                         </a>
+
                                     </div>
 
                                 </div>
