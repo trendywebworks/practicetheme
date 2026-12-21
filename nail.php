@@ -1,28 +1,28 @@
 <?php
 /*
-Template Name: Facial Page
+Template Name: Nail Page
 */
 ?>
 
-<!-- FACIAL HERO SECTION -->
+<!-- NAILS HERO SECTION -->
 <section class="facial-hero">
     <div class="container">
         <div class="row align-items-center">
 
             <div class="col-lg-6">
-                <h1>Discover Your Perfect Glow</h1>
+                <h1>Discover Your Perfect Nail Style</h1>
                 <p>
-                    Experience the ultimate skincare journey
-                    with our professional facial treatments.
+                    Give your hands a beautiful touch
+                    with our professional nail care and styling services.
                 </p>
                 <a href="#facial-types" class="btn btn-primary">
-                    Explore Treatments
+                    Explore Nail Services
                 </a>
             </div>
 
             <div class="col-lg-6">
                 <div class="facial-hero-image">
-                    <img src="images/Aurora Beauty & Nails — Centro Estetico a Trieste.jpg">
+                    <img src="images/nail-hero.jpg">
                 </div>
             </div>
 
@@ -30,13 +30,13 @@ Template Name: Facial Page
     </div>
 </section>
 
-<!-- FACIAL TYPES -->
+<!-- NAIL SERVICES -->
 <section class="facial-types py-5" id="facial-types">
     <div class="container">
 
         <div class="text-center mb-5">
-            <h2>Our Facial Treatments</h2>
-            <p>Discover the perfect facial for your skincare needs.</p>
+            <h2>Our Nail Services</h2>
+            <p>Explore our beautiful nail care and styling treatments.</p>
         </div>
 
         <div class="row g-4">
@@ -44,40 +44,40 @@ Template Name: Facial Page
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/Revitalize Your Skin with 5 Powerful Hydrating Facial Therapies.jpg">
+                        <img src="images/manicure.webp">
                     </div>
-                    <h4>Hydrating Facial</h4>
-                    <p>Replenish moisture and refresh your skin.</p>
+                    <h4>Classic Manicure</h4>
+                    <p>Keep your hands clean, soft and beautifully groomed.</p>
                 </div>
             </div>
 
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/The Protocol for a Professional Gold Leaf Infused Anti-Aging Treatment_________ – Pure Spa Direct.jpg">
+                        <img src="images/gel-nails.png">
                     </div>
-                    <h4>Gold Facial</h4>
-                    <p>Enjoy a luxurious and nourishing experience.</p>
+                    <h4>Gel Nail Extensions</h4>
+                    <p>Get elegant, glossy and long-lasting nail designs.</p>
                 </div>
             </div>
 
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/Aurora Beauty & Nails — Centro Estetico a Trieste.jpg">
+                        <img src="images/nail-art.jpg">
                     </div>
-                    <h4>Brightening Facial</h4>
-                    <p>Refresh dull-looking skin.</p>
+                    <h4>Creative Nail Art</h4>
+                    <p>Express your style with beautiful and creative nail designs.</p>
                 </div>
             </div>
 
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/LIMPIEZA FACIAL PROFUNDA + MASAJE DE RELAJACION_ – CLÍNICA ALVIVA.jpg">
+                        <img src="images/pedicure.webp">
                     </div>
-                    <h4>Deep Cleansing Facial</h4>
-                    <p>Cleanse and refresh your skin.</p>
+                    <h4>Luxury Pedicure</h4>
+                    <p>Pamper your feet with a relaxing and refreshing treatment.</p>
                 </div>
             </div>
 
@@ -92,19 +92,19 @@ Template Name: Facial Page
         <div class="row align-items-center g-4">
 
             <div class="col-lg-6">
-                <h2>Why Choose Our Facial Treatments?</h2>
+                <h2>Why Choose Our Nail Services?</h2>
                 <ul>
-                    <li>Deep cleansing and skin refreshment</li>
-                    <li>Improved skin hydration</li>
-                    <li>Smoother skin texture</li>
-                    <li>Personalized skincare experience</li>
-                    <li>Relaxing facial treatments</li>
+                    <li>Professional nail care and grooming</li>
+                    <li>Beautiful and creative nail designs</li>
+                    <li>Clean and hygienic nail tools</li>
+                    <li>Personalized nail styling experience</li>
+                    <li>Relaxing manicure and pedicure treatments</li>
                 </ul>
             </div>
 
             <div class="col-lg-6">
                 <div class="facial-benefits-image">
-                    <img src="images/How to Choose a Facial Spa in Fort Myers.jpg">
+                    <img src="images/nail-care.webp">
                 </div>
             </div>
 
@@ -116,8 +116,8 @@ Template Name: Facial Page
 <!-- FINAL CTA -->
 <section class="facial-cta py-5 text-center">
     <div class="container">
-        <h2>Ready to Refresh Your Skin?</h2>
-        <p>Book your facial appointment and enjoy a relaxing experience.</p>
+        <h2>Ready to Give Your Nails a Beautiful Look?</h2>
+        <p>Book your nail appointment and enjoy a relaxing beauty experience.</p>
         <a href="#" class="btn btn-primary">Book Your Appointment</a>
     </div>
 </section>
