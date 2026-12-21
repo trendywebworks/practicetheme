@@ -389,7 +389,7 @@
 
                 <div class="beauty-box-content">
 
-                    <a href="<?php echo site_url('/page-facial/'); ?>" class="types" target="_blank"
+                    <a href="<?php echo site_url('/facial/'); ?>" class="types" target="_blank"
                       rel="noopener">
                         FACIALS
                     </a>
@@ -401,7 +401,7 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="<?php echo site_url('/page-facial/'); ?>" class="view-text" target="_blank"
+                    <a href="<?php echo site_url('/facial/'); ?>" class="view-text" target="_blank"
                       rel="noopener">
                         VIEW
                     </a>
@@ -466,7 +466,7 @@
 
                                         </div>
 
-                                        <a href="<?php echo site_url('/page-facial/'); ?>" class="btn btn-primary"
+                                        <a href="<?php echo site_url('/facial/'); ?>" class="btn btn-primary"
                                             target="_blank" rel="noopener">
                                             Explore Facials
                                         </a>
