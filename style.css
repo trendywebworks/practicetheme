@@ -1,4 +1,3 @@
-
 /*
 Theme Name: RoofPro
 Theme URI: http://localhost/sanjana_wp
@@ -6,3 +5,8 @@ Author: Sanjana
 Description: My First Custom WordPress Theme
 Version: 1.0
 */
+@media screen and (min-width: 768px) {
+    button.menu-toggle {
+        display: none;
+    }
+}
