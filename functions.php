@@ -33,7 +33,7 @@ function roofpro_files() {
         );
     }
 
-    // Facial Page CSS
+    // Salon Page CSS
     if (is_page_template('page-facial.php')) {
         wp_enqueue_style(
             'facial-style',
