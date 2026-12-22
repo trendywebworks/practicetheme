@@ -363,7 +363,9 @@
                         <!-- BUTTON -->
 
                         <div class="nav-button">
-                            <a href="#"> ABOUT US</a>
+                            <a href="<?php echo esc_url(home_url('/about-us/')); ?>">
+                                ABOUT US
+                            </a>
                         </div>
 
                     </div>
