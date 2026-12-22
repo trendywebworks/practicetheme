@@ -648,11 +648,11 @@
 
                                         </div>
 
-                                        <a href="makeup.html"
-                                        class="btn btn-primary"
-                                        target="_blank" rel="noopener">
+                                        <a href="<?php echo site_url('/makeup/'); ?>" class="btn btn-primary" target="_blank"
+                                            rel="noopener">
                                             Explore Makeup
                                         </a>
+
                                     </div>
 
                                 </div>
@@ -670,7 +670,10 @@
             <div href="makeup.html" target="_blank" rel="noopener" class="beauty-box">
                 <div class="beauty-box-content">
 
-                    <a href="makeup.html" class="types"  target="_blank" rel="noopener">MAKEUP</a>
+                    <a href="<?php echo site_url('/makeup/'); ?>" class="types" target="_blank"
+                        rel="noopener">
+                        Makeup
+                    </a>
 
                     <h3>
                         MASTER THE NO-MAKEUP
@@ -679,7 +682,10 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="makeup.html" class="view-text" target="_blank" rel="noopener">VIEW</a>
+                    <a href="<?php echo site_url('/makeup/'); ?>" class="view-text" target="_blank"
+                        rel="noopener">
+                        VIEW
+                    </a>
 
                 </div>
             </div>
