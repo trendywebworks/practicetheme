@@ -93,8 +93,7 @@
                     <div class="service-category active">
 
                         <div class="service-circle">
-                            <img src="<?php echo esc_url( get_template_directory_uri() . '/images/makeup-img.jfif' ); ?>" alt="Salon Image">
-                            <!--<img src="images/makeup-img.jfif">-->
+                            <img src="<?php echo get_theme_file_uri('image/makeup-img.jfif'); ?>" alt="Salon Image">
                         </div>
 
                         <h6>MAKE UP</h6>
