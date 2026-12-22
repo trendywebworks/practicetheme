@@ -749,11 +749,11 @@
 
                                         </div>
 
-                                        <a href="hair.html"
-                                        class="btn btn-primary"
-                                        target="_blank" rel="noopener">
+                                        <a href="<?php echo site_url('/hair/'); ?>" class="btn btn-primary" target="_blank"
+                                            rel="noopener">
                                             Explore Facials
                                         </a>
+
                                     </div>
 
                                 </div>
@@ -771,7 +771,10 @@
             <div href="hair.html" target="_blank" rel="noopener" class="beauty-box">
                 <div class="beauty-box-content">
 
-                    <a href="hair.html" class="types"  target="_blank" rel="noopener">HAIR</a>
+                    <a href="<?php echo site_url('/hair/'); ?>" class="types" target="_blank"
+                        rel="noopener">
+                        HAIR
+                    </a>
 
                     <h3>
                         A HAIR AND BEAUTY SALON
@@ -780,7 +783,10 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="hair.html" target="_blank" rel="noopener" class="view-text">VIEW</a>
+                    <a href="<?php echo site_url('/hair/'); ?>" class="view-text" target="_blank"
+                        rel="noopener">
+                        VIEW
+                    </a>
 
                 </div>
             </div>
