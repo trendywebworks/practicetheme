@@ -95,6 +95,7 @@
                     <div class="footer-tags">
 
                         <a href="#">Beauty</a>
+                        <a href="<?php echo site_url('/facial/'); ?>">Facials</a>
                         <a href="#">Makeup</a>
                         <a href="#">Skincare</a>
                         <a href="#">Hair</a>
