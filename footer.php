@@ -96,12 +96,12 @@
 
                         <a href="#about-us">Beauty</a>
                         <a href="<?php echo site_url('/facial/'); ?>">Facials</a>
-                        <a href="<?php echo site_url('/makeup/'); ?>">">Makeup</a>
-                        <a href="<?php echo site_url('/gallery/'); ?>">">Skincare</a>
-                        <a href="<?php echo site_url('/hair/'); ?>">">Hair</a>
-                        <a href="<?php echo site_url('/nail/'); ?>">">Nails</a>
-                        <a href="<?php echo site_url('/gallery/'); ?>">">Trends</a>
-                        <a href="<?php echo site_url('/gallery/'); ?>">">Fashion</a>
+                        <a href="<?php echo site_url('/makeup/'); ?>">Makeup</a>
+                        <a href="<?php echo site_url('/gallery/'); ?>">Skincare</a>
+                        <a href="<?php echo site_url('/hair/'); ?>">Hair</a>
+                        <a href="<?php echo site_url('/nail/'); ?>">Nails</a>
+                        <a href="#service">Trends</a>
+                        <a href="#about-us">Fashion</a>
 
                     </div>
 
