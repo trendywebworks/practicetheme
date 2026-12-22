@@ -69,7 +69,7 @@ get_header();
         </div>
 
         <div class="gallery-item" data-category="nail">
-            <img src="<?php echo get_theme_file_uri('image/nail-2.jpg'); ?>" alt="Manicure">
+            <img src="<?php echo get_theme_file_uri('image/nail-3.jpg'); ?>" alt="Manicure">
         </div>
 
 
