@@ -25,7 +25,7 @@ get_header();
 
             <div class="col-lg-6">
                 <div class="facial-hero-image">
-                    <img src="images/Aurora Beauty & Nails — Centro Estetico a Trieste.jpg">
+                    <img src="<?php echo get_theme_file_uri('image/Aurora Beauty.jpg'); ?>" alt="facial Image">
                 </div>
             </div>
 
@@ -47,7 +47,8 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/Revitalize Your Skin with 5 Powerful Hydrating Facial Therapies.jpg">
+                      <img src="<?php echo get_theme_file_uri('images/Revitalize Your Skin with 5 Powerful Hydrating Facial Therapies.jpg'); ?>" 
+                      alt="Hydrating Facial Therapies">
                     </div>
                     <h4>Hydrating Facial</h4>
                     <p>Replenish moisture and refresh your skin.</p>
@@ -57,7 +58,8 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/The Protocol for a Professional Gold Leaf Infused Anti-Aging Treatment_________ – Pure Spa Direct.jpg">
+                        <img src="<?php echo get_theme_file_uri('images/The Protocol for a Professional Gold Leaf Infused Anti-Aging Treatment__________ – Pure Spa Direct.jpg'); ?>"
+                         alt="Gold Leaf Anti-Aging Treatment">
                     </div>
                     <h4>Gold Facial</h4>
                     <p>Enjoy a luxurious and nourishing experience.</p>
@@ -67,7 +69,8 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/Aurora Beauty & Nails — Centro Estetico a Trieste.jpg">
+                        <img src="<?php echo get_theme_file_uri('images/Aurora Beauty & Nails — Centro Estetico a Trieste.jpg'); ?>"
+                        alt="Aurora Beauty and Nails">
                     </div>
                     <h4>Brightening Facial</h4>
                     <p>Refresh dull-looking skin.</p>
@@ -77,7 +80,8 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/LIMPIEZA FACIAL PROFUNDA + MASAJE DE RELAJACION_ – CLÍNICA ALVIVA.jpg">
+                        <img src="<?php echo get_theme_file_uri('images/LIMPIEZA FACIAL PROFUNDA + MASAJE DE RELAJACION_ – CLÍNICA ALVIVA.jpg'); ?>"
+                        alt="Deep Facial Cleaning">
                     </div>
                     <h4>Deep Cleansing Facial</h4>
                     <p>Cleanse and refresh your skin.</p>
@@ -107,7 +111,8 @@ get_header();
 
             <div class="col-lg-6">
                 <div class="facial-benefits-image">
-                    <img src="images/How to Choose a Facial Spa in Fort Myers.jpg">
+                    <img src="<?php echo get_theme_file_uri('images/How to Choose a Facial Spa in Fort Myers.jpg'); ?>"
+                    alt="Facial Spa">
                 </div>
             </div>
 
