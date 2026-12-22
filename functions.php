@@ -44,7 +44,7 @@ function roofpro_files() {
     }
 
     // Gallery Page CSS
-    if (is_page('gallery.php')) {
+    if (is_page_template('gallery.php')) {
         wp_enqueue_style(
             'gallery-css',
             get_theme_file_uri('style/gallery.css')
