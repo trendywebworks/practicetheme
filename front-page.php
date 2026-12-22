@@ -65,7 +65,7 @@
 
 
     <!-- SERVICES SECTION -->
-    <section class="services-section py-5">
+    <section class="services-section py-5" id="service">
 
         <div class="container services-container text-center">
 
