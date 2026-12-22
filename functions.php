@@ -33,6 +33,16 @@ function roofpro_files() {
         );
     }
 
+     // About-us Page CSS
+    if (is_front_page()) {
+        wp_enqueue_style(
+            'about-us-style',
+            get_theme_file_uri('/style/about-us.css'),
+            array('common-style'),
+            time()
+        );
+    }
+
     // Salon Page CSS
     if (is_page_template(array('facial.php', 'makeup.php', 'nail.php', 'hair.php'))) {
         wp_enqueue_style(

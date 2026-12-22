@@ -278,7 +278,7 @@
 
     <!-- ABOUT / HAIR AND MAKEUP SECTION -->
 
-    <section class="beauty-about">
+    <section class="beauty-about" id="about-us">
 
         <div class="container beauty-container">
 
