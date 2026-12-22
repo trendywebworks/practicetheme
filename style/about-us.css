@@ -1,0 +1,192 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* ABOUT HERO */
+
+.about-hero {
+    background: #fff1f5;
+    padding: 110px 0;
+    text-align: center;
+}
+
+.about-hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-subtitle {
+    color: #c026f5;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.about-hero h1 {
+    font-size: 65px;
+    font-weight: 700;
+    color: #101b3c;
+    margin: 20px 0;
+}
+
+.about-hero h1 span {
+    color: #c026f5;
+}
+
+.about-hero p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* OUR STORY */
+
+.about-story {
+    background: #fff;
+}
+
+.about-story-image {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.about-story-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-story-content {
+    padding: 30px 40px;
+}
+
+.about-story-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #101b3c;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.about-story-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+
+/* WHY CHOOSE US */
+
+.about-why {
+    background: #fff1f5;
+    padding: 90px 0;
+}
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-heading h2 {
+    color: #101b3c;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.about-heading p {
+    color: #666;
+}
+
+.about-feature {
+    background: #fff;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.about-feature:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-feature i {
+    font-size: 40px;
+    color: #c026f5;
+}
+
+.about-feature h4 {
+    color: #101b3c;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 20px 0 12px;
+}
+
+.about-feature p {
+    color: #777;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* BUTTON */
+
+.about-hero .btn,
+.about-story-content .btn {
+    background: #c026f5;
+    border: 1px solid #c026f5;
+    padding: 13px 30px;
+    border-radius: 5px;
+}
+
+.about-hero .btn:hover,
+.about-story-content .btn:hover {
+    background: #101b3c;
+    border-color: #101b3c;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .about-hero h1 {
+        font-size: 48px;
+    }
+
+    .about-story-content {
+        padding: 35px 10px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .about-hero {
+        padding: 75px 15px;
+    }
+
+    .about-hero h1 {
+        font-size: 38px;
+    }
+
+    .about-story,
+    .about-why {
+        padding: 60px 0;
+    }
+
+    .about-story-image img {
+        height: 300px;
+    }
+
+    .about-story-content h2,
+    .about-heading h2 {
+        font-size: 30px;
+    }
+
+}
