@@ -25,7 +25,7 @@ get_header();
 
             <div class="col-lg-6">
                 <div class="facial-hero-image">
-                    <img src="images/nail-hero.jpg">
+                    <img src="<?php echo get_theme_file_uri('image/nail-hero.jpg'); ?>" alt="nail care">
                 </div>
             </div>
 
