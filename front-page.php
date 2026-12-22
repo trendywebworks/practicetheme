@@ -800,7 +800,7 @@
 
 <!-- TESTIMONIALS SECTION -->
 
-<section class="testimonials text-center">
+<section class="testimonials text-center" id="testimonials">
 
     <div class="container beauty-container">
 
