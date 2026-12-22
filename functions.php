@@ -34,7 +34,7 @@ function roofpro_files() {
     }
 
      // About-us Page CSS
-    if (is_front_page()) {
+    if (is_page('about-us')) {
         wp_enqueue_style(
             'about-us-style',
             get_theme_file_uri('/style/about-us.css'),
