@@ -37,7 +37,7 @@ get_header();
     <div class="gallery-grid">
 
         <div class="gallery-item" data-category="facial">
-            <img src="<?php echo get_theme_file_uri('image/facial-1.jpg'); ?>" alt="Facial Treatment">
+            <img src="<?php echo get_theme_file_uri('image/facial-1.avif'); ?>" alt="Facial Treatment">
         </div>
 
         <div class="gallery-item" data-category="nail">
@@ -65,7 +65,7 @@ get_header();
         </div>
 
         <div class="gallery-item" data-category="facial">
-            <img src="<?php echo get_theme_file_uri('image/facial-2.jpg'); ?>" alt="Skincare">
+            <img src="<?php echo get_theme_file_uri('image/facial-3.avif'); ?>" alt="Skincare">
         </div>
 
         <div class="gallery-item" data-category="nail">
