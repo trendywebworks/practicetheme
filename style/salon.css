@@ -95,14 +95,6 @@ html {
     transition: 0.3s ease;
 }
 
-.facial-card-image {
-    width: 100%;
-    height: 250px;
-    overflow: hidden;
-    border-radius: 10px;
-    margin-bottom: 20px;
-}
-
 .facial-card-image img {
     width: 100%;
     height: 100%;
@@ -117,7 +109,8 @@ html {
 
 .facial-card-image {
     width: 100%;
-    height: 220px;
+    height: 250px;
+    overflow: hidden;
     background: #ead7e8;
     border-radius: 10px;
     margin-bottom: 20px;
@@ -266,6 +259,89 @@ html {
 
     .facial-cta h2 {
         font-size: 30px;
+    }
+
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 991px) {
+
+    .facial-types {
+        padding: 40px 0;
+    }
+
+    .facial-types h2 {
+        font-size: 34px;
+    }
+
+    .facial-card {
+        padding: 22px;
+    }
+
+    .facial-card-image {
+        height: 200px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 767px) {
+
+    .facial-types .row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .facial-types h2 {
+        font-size: 28px;
+    }
+
+    .facial-types .text-center p {
+        font-size: 14px;
+    }
+
+    .facial-card {
+        padding: 20px;
+    }
+
+    .facial-card-image {
+        height: 230px;
+    }
+
+    .facial-card h4 {
+        font-size: 18px;
+    }
+
+    .facial-card p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ==============================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+    .facial-types h2 {
+        font-size: 25px;
+    }
+
+    .facial-card {
+        padding: 15px;
+    }
+
+    .facial-card-image {
+        height: 200px;
     }
 
 }
