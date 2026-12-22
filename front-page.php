@@ -94,7 +94,6 @@
 
                         <div class="service-circle">
                             <img src="<?php echo get_theme_file_uri('image/makeup-img.jfif'); ?>" alt="Salon Image">
-                            <!--<img src="images/makeup-img.jfif">-->
                         </div>
 
                         <h6>MAKE UP</h6>
