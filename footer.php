@@ -94,14 +94,14 @@
 
                     <div class="footer-tags">
 
-                        <a href="#">Beauty</a>
+                        <a href="#about-us">Beauty</a>
                         <a href="<?php echo site_url('/facial/'); ?>">Facials</a>
-                        <a href="#">Makeup</a>
-                        <a href="#">Skincare</a>
-                        <a href="#">Hair</a>
-                        <a href="#">Nails</a>
-                        <a href="#">Trends</a>
-                        <a href="#">Fashion</a>
+                        <a href="<?php echo site_url('/makeup/'); ?>">">Makeup</a>
+                        <a href="<?php echo site_url('/gallery/'); ?>">">Skincare</a>
+                        <a href="<?php echo site_url('/hair/'); ?>">">Hair</a>
+                        <a href="<?php echo site_url('/nail/'); ?>">">Nails</a>
+                        <a href="<?php echo site_url('/gallery/'); ?>">">Trends</a>
+                        <a href="<?php echo site_url('/gallery/'); ?>">">Fashion</a>
 
                     </div>
 
