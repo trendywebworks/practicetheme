@@ -33,11 +33,21 @@ function roofpro_files() {
         );
     }
 
-     // About-us Page CSS
+    // About-us Page CSS
     if (is_page('about-us')) {
         wp_enqueue_style(
             'about-us-style',
             get_theme_file_uri('/style/about-us.css'),
+            array('common-style'),
+            time()
+        );
+    }
+
+    // Gallery Page CSS
+    if (is_page('gallery.php')) {
+        wp_enqueue_style(
+            'gallery-css',
+            get_theme_file_uri('style/gallery.css'),
             array('common-style'),
             time()
         );
