@@ -61,7 +61,23 @@ get_header();
         </div>
 
         <div class="gallery-item" data-category="makeup">
-            <img src="<?php echo get_theme_file_uri('image/makeup-1.jpg'); ?>" alt="Makeup">
+            <img src="<?php echo get_theme_file_uri('image/makeup-2.webp'); ?>" alt="Makeup">
+        </div>
+
+        <div class="gallery-item" data-category="hair">
+            <img src="<?php echo get_theme_file_uri('image/hair-2.jpg'); ?>" alt="Hair Styling">
+        </div>
+
+        <div class="gallery-item" data-category="makeup">
+            <img src="<?php echo get_theme_file_uri('image/makeup-3.jpg'); ?>" alt="Makeup">
+        </div>
+
+        <div class="gallery-item" data-category="hair">
+            <img src="<?php echo get_theme_file_uri('image/hair-3.webp'); ?>" alt="Hair Styling">
+        </div>
+
+        <div class="gallery-item" data-category="hair">
+            <img src="<?php echo get_theme_file_uri('image/hair-4.jpg'); ?>" alt="Hair Styling">
         </div>
 
         <div class="gallery-item" data-category="facial">
