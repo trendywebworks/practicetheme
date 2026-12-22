@@ -47,9 +47,7 @@ function roofpro_files() {
     if (is_page('gallery.php')) {
         wp_enqueue_style(
             'gallery-css',
-            get_theme_file_uri('style/gallery.css'),
-            array('common-style'),
-            time()
+            get_theme_file_uri('style/gallery.css')
         );
     }
 
