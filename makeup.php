@@ -18,14 +18,14 @@ get_header();
                     Enhance your natural beauty with our professional
                     makeup services for every special occasion.
                 </p>
-                <a href="#facial-types" class="btn btn-primary">
+                <a href="#makeup-types" class="btn btn-primary">
                     Explore Makeup Services
                 </a>
             </div>
 
             <div class="col-lg-6">
                 <div class="facial-hero-image">
-                    <img src="images//bridal-makeup.jpg">
+                    <img src="<?php echo get_theme_file_uri('image/bridal-makeup.jpg'); ?>" alt="makeup">
                 </div>
             </div>
 
@@ -34,7 +34,7 @@ get_header();
 </section>
 
 <!-- MAKEUP TYPES -->
-<section class="facial-types py-5" id="facial-types">
+<section class="facial-types py-5" id="makeup-types">
     <div class="container">
 
         <div class="text-center mb-5">
@@ -47,7 +47,7 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/bridal-makeup.jpg">
+                        <img src="<?php echo get_theme_file_uri('image/bridal-makeup.jpg'); ?>" alt="makeup">
                     </div>
                     <h4>Bridal Makeup</h4>
                     <p>Look stunning and elegant on your special wedding day.</p>
@@ -57,7 +57,7 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/party-makeup.jpg">
+                        <img src="<?php echo get_theme_file_uri('image/party-makeup.jpg'); ?>" alt="makeup">
                     </div>
                     <h4>Party Makeup</h4>
                     <p>Get a glamorous look for parties and celebrations.</p>
@@ -67,7 +67,7 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/engagement-makeup.png">
+                        <img src="<?php echo get_theme_file_uri('image/engagement-makeup.png'); ?>" alt="makeup">
                     </div>
                     <h4>Engagement Makeup</h4>
                     <p>Enjoy a flawless and beautiful look for your engagement.</p>
@@ -77,7 +77,7 @@ get_header();
             <div class="col-lg-6 col-md-6">
                 <div class="facial-card">
                     <div class="facial-card-image">
-                        <img src="images/HD-makeup.jpg">
+                        <img src="<?php echo get_theme_file_uri('image/HD-makeup.jpg'); ?>" alt="makeup">
                     </div>
                     <h4>HD Makeup</h4>
                     <p>Experience a smooth and camera-ready makeup finish.</p>
@@ -107,7 +107,7 @@ get_header();
 
             <div class="col-lg-6">
                 <div class="facial-benefits-image">
-                    <img src="images/makeup-artist.jpg">
+                    <img src="<?php echo get_theme_file_uri('image/makeup-artist.jpg'); ?>" alt="makeup">
                 </div>
             </div>
 
@@ -121,7 +121,9 @@ get_header();
     <div class="container">
         <h2>Ready to Get Your Perfect Makeup Look?</h2>
         <p>Book your makeup appointment and get ready to shine on every occasion.</p>
-        <a href="#" class="btn btn-primary">Book Your Appointment</a>
+        <a href="<?php echo site_url('/contact-us/'); ?>" class="btn btn-primary">
+            Book Your Appointment
+        </a>
     </div>
 </section>
 
