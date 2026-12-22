@@ -61,6 +61,17 @@ function roofpro_files() {
         );
     }
 
+    // Gallery JavaScript
+    if (is_page('gallery')) {
+        wp_enqueue_script(
+            'gallery-js',
+            get_theme_file_uri('js/gallery.js'),
+            array('jquery'),
+            '1.0',
+            true
+        );
+    }
+
     // Bootstrap JS
     wp_enqueue_script(
         'bootstrap-js',
