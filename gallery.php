@@ -60,6 +60,19 @@ get_header();
             <img src="<?php echo get_theme_file_uri('image/nail-2.jpg'); ?>" alt="Manicure">
         </div>
 
+        <div class="gallery-item" data-category="makeup">
+            <img src="<?php echo get_theme_file_uri('image/makeup-1.jpg'); ?>" alt="Makeup">
+        </div>
+
+        <div class="gallery-item" data-category="facial">
+            <img src="<?php echo get_theme_file_uri('image/facial-2.jpg'); ?>" alt="Skincare">
+        </div>
+
+        <div class="gallery-item" data-category="nail">
+            <img src="<?php echo get_theme_file_uri('image/nail-2.jpg'); ?>" alt="Manicure">
+        </div>
+
+
     </div>
 
 </section>
