@@ -457,7 +457,7 @@
     width: 50px;
     height: 10px;
     border-top: 3px solid #bd00ff;
-    margin: auto;
+    margin: 30px auto;
 }
 
 
@@ -474,14 +474,14 @@
 }
 
 .author-name .author-bio {
-    color: #fff;
+    color: #fff !important;
 }
 
 .item-content-wrapper {
-    background-color: #f7f8fb2e;
-    border: none;
+    background-color: #f7f8fb2e !important;
+    border: none !important;
 }
 
 .item-content p {
-    color: #3c41507a;
+    color: #3c41507a !important;
 }
