@@ -67,21 +67,25 @@ get_header();
 
                         <div class="col-md-4">
 
-                            <div class="service-box">
+                            <a href="<?php the_permalink(); ?>" class="service-card-link">
 
-                                <?php if (has_post_thumbnail()) : ?>
+                                <div class="service-box">
 
-                                    <?php the_post_thumbnail('medium_large'); ?>
+                                    <?php if (has_post_thumbnail()) : ?>
 
-                                <?php endif; ?>
+                                        <?php the_post_thumbnail('medium_large'); ?>
 
-                                <h3><?php the_title(); ?></h3>
+                                    <?php endif; ?>
 
-                                <div class="service-description">
-                                    <?php the_excerpt(); ?>
+                                    <h3><?php the_title(); ?></h3>
+
+                                    <div class="service-description">
+                                        <?php the_excerpt(); ?>
+                                    </div>
+
                                 </div>
 
-                            </div>
+                            </a>   
 
                         </div>
 
