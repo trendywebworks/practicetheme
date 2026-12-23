@@ -81,7 +81,7 @@ get_header();
                         your absolute best.
                     </p>
 
-                    <a href="<?php echo esc_url(home_url('/contact-us/')); ?>"
+                    <a href="<?php echo esc_url(home_url('/contact-us-2/')); ?>"
                        class="btn btn-primary">
                         Contact Us
                     </a>
