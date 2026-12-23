@@ -473,7 +473,7 @@
     border: none !important;
 }
 
-.author-name .author-bio {
+h3.author-name {
     color: #fff !important;
 }
 
@@ -482,6 +482,7 @@
     border: none !important;
 }
 
-.item-content p {
-    color: #3c41507a !important;
+.item-content p ,
+.author-designation {
+    color: #d8d8d8d6  !important;
 }
