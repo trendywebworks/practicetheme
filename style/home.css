@@ -469,8 +469,8 @@
 }
 
 .single-item-wrapper {
-    background-color: #ffffff38;
-    border: none;
+    background-color: #ffffff38 !important;
+    border: none !important;
 }
 
 .author-name .author-bio {
