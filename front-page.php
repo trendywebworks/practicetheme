@@ -390,8 +390,7 @@
 
                 <div class="beauty-box-content">
 
-                    <a href="<?php echo site_url('/facial/'); ?>" class="types" target="_blank"
-                      rel="noopener">
+                    <a href="<?php echo site_url('/facial/'); ?>" class="types">
                         FACIALS
                     </a>
 
@@ -402,8 +401,7 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="<?php echo site_url('/facial/'); ?>" class="view-text" target="_blank"
-                      rel="noopener">
+                    <a href="<?php echo site_url('/facial/'); ?>" class="view-text">
                         VIEW
                     </a>
                 </div>
@@ -467,8 +465,7 @@
 
                                         </div>
 
-                                        <a href="<?php echo site_url('/facial/'); ?>" class="btn btn-primary"
-                                            target="_blank" rel="noopener">
+                                        <a href="<?php echo site_url('/facial/'); ?>" class="btn btn-primary">
                                             Explore Facials
                                         </a>
 
@@ -489,8 +486,7 @@
             <div href="facials.html" target="_blank" rel="noopener" class="beauty-box">
                 <div class="beauty-box-content">
 
-                    <a href="<?php echo site_url('/nail/'); ?>" class="types" target="_blank"
-                      rel="noopener">
+                    <a href="<?php echo site_url('/nail/'); ?>" class="types">
                         NAILS
                     </a>
 
@@ -501,8 +497,7 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="<?php echo site_url('/nail/'); ?>" class="view-text" target="_blank"
-                      rel="noopener">
+                    <a href="<?php echo site_url('/nail/'); ?>" class="view-text">
                         VIEW
                     </a>
 
@@ -571,8 +566,7 @@
 
                                         </div>
 
-                                        <a href="<?php echo site_url('/nail/'); ?>" class="btn btn-primary" target="_blank"
-                                            rel="noopener">
+                                        <a href="<?php echo site_url('/nail/'); ?>" class="btn btn-primary">
                                             Explore nails
                                         </a>
 
@@ -650,8 +644,7 @@
 
                                         </div>
 
-                                        <a href="<?php echo site_url('/makeup/'); ?>" class="btn btn-primary" target="_blank"
-                                            rel="noopener">
+                                        <a href="<?php echo site_url('/makeup/'); ?>" class="btn btn-primary">
                                             Explore Makeup
                                         </a>
 
@@ -672,8 +665,7 @@
             <div href="makeup.html" target="_blank" rel="noopener" class="beauty-box">
                 <div class="beauty-box-content">
 
-                    <a href="<?php echo site_url('/makeup/'); ?>" class="types" target="_blank"
-                        rel="noopener">
+                    <a href="<?php echo site_url('/makeup/'); ?>" class="types">
                         Makeup
                     </a>
 
@@ -684,8 +676,7 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="<?php echo site_url('/makeup/'); ?>" class="view-text" target="_blank"
-                        rel="noopener">
+                    <a href="<?php echo site_url('/makeup/'); ?>" class="view-text">
                         VIEW
                     </a>
 
@@ -751,8 +742,7 @@
 
                                         </div>
 
-                                        <a href="<?php echo site_url('/hair/'); ?>" class="btn btn-primary" target="_blank"
-                                            rel="noopener">
+                                        <a href="<?php echo site_url('/hair/'); ?>" class="btn btn-primary">
                                             Explore Facials
                                         </a>
 
@@ -773,8 +763,7 @@
             <div href="hair.html" target="_blank" rel="noopener" class="beauty-box">
                 <div class="beauty-box-content">
 
-                    <a href="<?php echo site_url('/hair/'); ?>" class="types" target="_blank"
-                        rel="noopener">
+                    <a href="<?php echo site_url('/hair/'); ?>" class="types">
                         HAIR
                     </a>
 
@@ -785,8 +774,7 @@
 
                     <div class="heading-line"></div>
 
-                    <a href="<?php echo site_url('/hair/'); ?>" class="view-text" target="_blank"
-                        rel="noopener">
+                    <a href="<?php echo site_url('/hair/'); ?>" class="view-text">
                         VIEW
                     </a>
 
