@@ -535,14 +535,14 @@ nav {
 
 /* ACTIVE NAVBAR */
 
-/* ACTIVE PAGE NAVBAR */
-
-.nav-links li.current_page_item > a {
-    color: #c49a6c !important;
+.nav-links li.current-menu-item > a {
+    color: #c49a6c;
     position: relative;
 }
 
-.nav-links li.current_page_item > a::after {
+/* UNDERLINE */
+
+.nav-links li.current-menu-item > a::after {
     content: "";
     position: absolute;
     width: 60%;
