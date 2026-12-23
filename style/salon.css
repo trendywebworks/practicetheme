@@ -345,3 +345,73 @@ html {
     }
 
 }
+
+
+/* SERVICES PAGE */
+
+.services-page {
+    background-color: #fff8fa;
+}
+
+/* Page Heading */
+.services-page h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #29202a;
+    margin-bottom: 15px;
+}
+
+.services-page > .container > .text-center p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Category Heading */
+.service-category h2 {
+    font-size: 27px;
+    font-weight: 600;
+    color: #29202a;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e8b8cc;
+}
+
+/* Service Card */
+.service-box {
+    height: 100%;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+    padding-bottom: 20px;
+}
+
+.service-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.13);
+}
+
+/* Service Image */
+.service-box img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Service Title */
+.service-box h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #29202a;
+    margin: 18px 18px 10px;
+}
+
+/* Service Description */
+.service-description {
+    padding: 0 18px;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
