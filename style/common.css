@@ -532,3 +532,22 @@ nav {
     }
 
 }
+
+/* ACTIVE NAVBAR */
+
+.nav-links li.current-menu-item > a {
+    color: #c49a6c;
+    position: relative;
+}
+
+/* UNDERLINE */
+
+.nav-links li.current-menu-item > a::after {
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 2px;
+    background-color: #c49a6c;
+    bottom: 2px;
+    left: 20%;
+}
