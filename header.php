@@ -36,7 +36,7 @@
                 class="service-book-btn"
                 data-bs-toggle="modal"
                 data-bs-target="#appointmentModal">
-            Book Appointment
+                REQUEST AN APPOINTMENT
         </button>
     </div>
 
@@ -45,3 +45,43 @@
     </button>
 
 </nav>
+
+<!-- APPOINTMENT POPUP -->
+
+<div class="modal fade" id="appointmentModal" tabindex="-1"
+     aria-labelledby="appointmentModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="appointmentModalLabel">
+                    Book Your Appointment
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <input type="hidden" id="current-service"
+                 value="<?php echo esc_attr(get_the_title()); ?>">
+
+                <?php
+                echo do_shortcode('[wpforms id="547" title="false"]');
+                ?>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</main>
+
