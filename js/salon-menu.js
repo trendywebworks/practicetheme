@@ -10,3 +10,16 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+jQuery(document).ready(function($) {
+
+    // Get current service title
+    var serviceName = $('#current-service').val();
+
+    // Select service automatically in WPForms
+    if (serviceName) {
+        $('#wpforms-547-field_7').val(serviceName).trigger('change');
+    }
+
+});

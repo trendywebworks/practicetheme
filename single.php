@@ -64,6 +64,9 @@
 
             <div class="modal-body">
 
+                <input type="hidden" id="current-service"
+                 value="<?php echo esc_attr(get_the_title()); ?>">
+
                 <?php
                 echo do_shortcode('[wpforms id="547" title="false"]');
                 ?>
