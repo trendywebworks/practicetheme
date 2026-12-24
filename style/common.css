@@ -73,7 +73,36 @@ nav {
     font-weight: 600;
     text-transform: uppercase;
     text-decoration: none;
+    border: none;
 }
+
+/*===== NAVBAR APPOINTMENT POPUP =====*/
+/* APPOINTMENT POPUP */
+
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.modal-header {
+    background: #fff1f6;
+    padding: 20px 45px;
+}
+
+.modal-title {
+    font-weight: 700;
+    color: #29202a;
+}
+
+.modal-body {
+    padding: 25px 45px;
+}
+
+.service-book-btn {
+    border: none;
+    cursor: pointer;
+}
+
 
 /* =========================
    NAVBAR RESPONSIVE
