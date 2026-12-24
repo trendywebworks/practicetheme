@@ -62,7 +62,8 @@ nav {
     gap: 10px;
 }
 
-.nav-button button {
+.nav-button button ,
+.nav-button a {
 
     background: linear-gradient(90deg, #e000ff, #8b00ff);
     color: white;
