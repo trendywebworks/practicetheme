@@ -29,9 +29,10 @@
                        class="service-book-btn">
                         Book Appointment
                     </a>-->
-                    
+
                     <div class="nav-button">
-                        <a href="<?php echo esc_url(site_url('/book-appointment/')); ?>">
+                        <a href="<?php echo esc_url(site_url('/book-appointment/')); ?>"
+                        class="service-book-btn" >
                             Book Appointment
                         </a>
                     </div>
