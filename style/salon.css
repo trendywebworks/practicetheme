@@ -485,7 +485,7 @@ html {
 
 .modal-header {
     background: #fff1f6;
-    padding: 20px;
+    padding: 20px 45px;
 }
 
 .modal-title {
@@ -494,7 +494,7 @@ html {
 }
 
 .modal-body {
-    padding: 25px;
+    padding: 25px 45px;
 }
 
 .service-book-btn {

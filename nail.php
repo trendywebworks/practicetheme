@@ -121,10 +121,47 @@ get_header();
     <div class="container">
         <h2>Ready to Give Your Nails a Beautiful Look?</h2>
         <p>Book your nail appointment and enjoy a relaxing beauty experience.</p>
-        <a href="<?php echo site_url('/contact-us/'); ?>" class="btn btn-primary">
+        
+        <button type="button"
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#appointmentModal">
             Book Your Appointment
-        </a>
+        </button>
+
     </div>
 </section>
+
+
+<!-- APPOINTMENT MODAL -->
+
+<div class="modal fade" id="appointmentModal" tabindex="-1"
+     aria-labelledby="appointmentModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="appointmentModalLabel">
+                    Book Your Appointment
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <?php echo do_shortcode('[wpforms id="547" title="false"]'); ?>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
 
 <?php get_footer(); ?>
