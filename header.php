@@ -32,7 +32,12 @@
     ?>
 
     <div class="nav-button">
-      <a href="#">REQUEST AN APPOINTMENT</a>
+        <button type="button"
+                class="service-book-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#appointmentModal">
+            Book Appointment
+        </button>
     </div>
 
     <button class="menu-toggle" type="button" aria-label="Toggle navigation">
