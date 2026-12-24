@@ -13,6 +13,8 @@
 
                     <h1><?php the_title(); ?></h1>
 
+                    <div class="heading-line"></div>
+
                     <?php if (has_post_thumbnail()) : ?>
                         <div class="single-service-image">
                             <?php the_post_thumbnail('large'); ?>
