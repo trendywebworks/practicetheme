@@ -58,7 +58,7 @@ nav {
 }
 
 .nav-button {
-    display: flex;
+    display: inline-block;
     gap: 10px;
 }
 
@@ -72,11 +72,6 @@ nav {
     font-weight: 600;
     text-transform: uppercase;
     text-decoration: none;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
 }
 
 /* =========================
