@@ -25,16 +25,13 @@
                         <?php the_content(); ?>
                     </div>
 
-                    <!--<a href="<?php echo esc_url(site_url('/book-appointment/')); ?>"
-                       class="service-book-btn">
-                        Book Appointment
-                    </a>-->
-
                     <div class="nav-button">
-                        <a href="<?php echo esc_url(site_url('/book-appointment/')); ?>"
-                        class="service-book-btn" >
-                            Book Appointment
-                        </a>
+                        <button type="button"
+                                class="service-book-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#appointmentModal">
+                             Book Appointment
+                        </button>
                     </div>
 
                 </div>
@@ -44,6 +41,41 @@
         <?php endif; ?>
 
     </div>
+
+
+<!-- APPOINTMENT POPUP -->
+
+<div class="modal fade" id="appointmentModal" tabindex="-1"
+     aria-labelledby="appointmentModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="appointmentModalLabel">
+                    Book Your Appointment
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <?php
+                echo do_shortcode('[wpforms id="547" title="false"]');
+                ?>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
 
 </main>
 
